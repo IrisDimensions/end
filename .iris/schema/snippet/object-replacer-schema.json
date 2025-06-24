@@ -1,0 +1,53 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://volmit.com/iris-schema/irismodobjectreplacer.json",
+    "anyOf": [
+        {
+            "description": "A biome replacer",
+            "type": "object",
+            "required": [
+                "find",
+                "replace"
+            ],
+            "properties": {
+                "find": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {"$ref": "#/definitions/erzobjects"},
+                    "description": "find\nA list of objects to find\n   \nList<Object>\n\n    \n* Default Value is an empty list\n* At least one entry must be defined, or just remove this list.\nMust be a valid Object (use ctrl+space for auto complete!)"
+                },
+                "replace": {
+                    "type": "string",
+                    "$ref": "#/definitions/erzbiomes",
+                    "description": "replace\nAn object to replace it with\n   \nIris Biome\n\n    \n* Default Value is \nMust be a valid biomes (use ctrl+space for auto complete!)"
+                }
+            }
+        },
+        {"type": "string"}
+    ],
+    "definitions": {
+        "erzobjects": {"enum": [
+            "chorus/4",
+            "chorus/3",
+            "chorus/2",
+            "chorus/1",
+            "chorus/8",
+            "chorus/7",
+            "pillar/5",
+            "chorus/6",
+            "chorus/5",
+            "pillar/2",
+            "pillar/4",
+            "chorus/9",
+            "pillar/3",
+            "pillar/cage",
+            "chorus/12",
+            "chorus/11",
+            "chorus/10"
+        ]},
+        "erzbiomes": {"enum": [
+            "void",
+            "barrens"
+        ]}
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "name": "Barrens",
+    "derivative": "END_BARRENS",
+    "vanillaDerivative": "END_BARRENS",
+    "layers": [
+        {
+            "palette": [
+                {
+                    "block": "minecraft:air"
+                }
+            ]
+        }
+    ],
+    "caveCeilingLayers": [
+        {
+            "palette": [
+                {
+                    "block": "minecraft:air"
+                }
+            ]
+        }
+    ],
+    "generators": [
+        {
+            "generator": "barrens",
+            "min": 10,
+            "max": 20
+        }
+    ],
+    "objects": [
+        {
+            "slopeCondition": {
+                "maximumSlope": 0.69
+            },
+            "place": [
+                "chorus/1",
+                "chorus/2",
+                "chorus/3",
+                "chorus/4",
+                "chorus/5",
+                "chorus/6",
+                "chorus/7",
+                "chorus/8",
+                "chorus/9",
+                "chorus/10",
+                "chorus/11",
+                "chorus/12"
+            ],
+            "density": 3,
+            "chance": 0.4,
+            "translate": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            }
+        }
+    ]
+}

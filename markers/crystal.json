@@ -1,0 +1,7 @@
+{
+    "exhaustionChance": 1,
+    "spawners": [
+        "crystal"
+    ],
+    "emptyAbove": false
+}

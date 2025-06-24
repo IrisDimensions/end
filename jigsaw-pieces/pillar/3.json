@@ -1,0 +1,25 @@
+{
+    "object": "pillar/3",
+    "placementOptions": {
+        "place": [
+            "pillar/3"
+        ],
+        "mode": "CENTER_STILT",
+        "translate": {
+            "x": 0,
+            "y": 20,
+            "z": 0,
+            "yRandom": 20
+        },
+        "markers": [
+            {
+                "mark": [
+                    {
+                        "block": "minecraft:bedrock"
+                    }
+                ],
+                "marker": "crystal"
+            }
+        ]
+    }
+}

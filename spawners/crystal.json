@@ -1,0 +1,12 @@
+{
+    "group": "UNDERWATER",
+    "initialSpawns": [
+        {
+            "energyMultiplier": 0,
+            "entity": "crystal",
+            "minSpawns": 1,
+            "maxSpawns": 1,
+            "rarity": 1
+        }
+    ]
+}

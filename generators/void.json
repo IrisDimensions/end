@@ -1,0 +1,15 @@
+{
+    "interpolator": {
+        "function": "BILINEAR_STARCAST_9",
+        "horizontalScale": 9
+    },
+    "seed": 1,
+    "composite": [
+        {
+            "seed": 1,
+            "style": {
+                "style": "FLAT"
+            }
+        }
+    ]
+}

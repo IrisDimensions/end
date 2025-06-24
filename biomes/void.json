@@ -1,0 +1,30 @@
+{
+    "name": "Void",
+    "layers": [
+        {
+            "palette": [
+                {
+                    "block": "minecraft:air"
+                }
+            ]
+        }
+    ],
+    "derivative": "THE_END",
+    "vanillaDerivative": "THE_END",
+    "caveCeilingLayers": [
+        {
+            "palette": [
+                {
+                    "block": "minecraft:air"
+                }
+            ]
+        }
+    ],
+    "generators": [
+        {
+            "generator": "void",
+            "min": -10,
+            "max": -10
+        }
+    ]
+}

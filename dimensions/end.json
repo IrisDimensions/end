@@ -1,0 +1,65 @@
+{
+    "name": "End",
+    "version": 1,
+    "environment": "THE_END",
+    "dimensionHeightEnd": {
+        "min": 0,
+        "max": 256
+    },
+    "fluidHeight": 64,
+    "bedrock": false,
+    "continentalStyle": {
+        "expression": "continental",
+        "fracture": {
+            "style": "FRACTAL_SMOKE",
+            "axialFracturing": true,
+            "multiplier": 1,
+            "fracture": {
+                "style": "STATIC",
+                "multiplier": 1,
+                "axialFracturing": true
+            }
+        },
+        "axialFracturing": true
+    },
+    "regions": [
+        "barrens"
+    ],
+    "fluidPalette": {
+        "palette": [
+            {
+                "block": "minecraft:air"
+            }
+        ]
+    },
+    "rockPalette": {
+        "palette": [
+            {
+                "block": "minecraft:end_stone"
+            }
+        ]
+    },
+    "mode": {
+        "type": "OVERWORLD"
+    },
+    "landChance": 0.5,
+    "ores": [
+        {
+            "chanceStyle": {
+                "expression": "void"
+            },
+            "generateSurface": true,
+            "range": {
+                "min": 0,
+                "max": 200
+            },
+            "palette": {
+                "palette": [
+                    {
+                        "block": "minecraft:air"
+                    }
+                ]
+            }
+        }
+    ]
+}

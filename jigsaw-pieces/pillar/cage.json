@@ -1,0 +1,25 @@
+{
+    "object": "pillar/cage",
+    "placementOptions": {
+        "place": [
+            "pillar/cage"
+        ],
+        "mode": "CENTER_STILT",
+        "translate": {
+            "x": 0,
+            "y": 20,
+            "z": 0,
+            "yRandom": 20
+        },
+        "markers": [
+            {
+                "mark": [
+                    {
+                        "block": "minecraft:bedrock"
+                    }
+                ],
+                "marker": "crystal"
+            }
+        ]
+    }
+}

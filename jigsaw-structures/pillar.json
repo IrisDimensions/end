@@ -1,0 +1,11 @@
+{
+    "forcePlace": true,
+    "pieces": [
+        "pillar/2",
+        "pillar/2",
+        "pillar/3",
+        "pillar/4",
+        "pillar/5",
+        "pillar/cage"
+    ]
+}

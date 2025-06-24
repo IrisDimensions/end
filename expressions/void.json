@@ -1,0 +1,26 @@
+{
+    "expression": "if(h < f, 0, f - min(h - f, multiplier * n(x, z)) < y)",
+    "variables": [
+        {
+            "name": "h",
+            "engineStreamValue": "HEIGHT"
+        },
+        {
+            "name": "f",
+            "staticValue": 127
+        },
+        {
+            "name": "multiplier",
+            "staticValue": 20
+        }
+    ],
+    "functions": [
+        {
+            "args": 2,
+            "name": "n",
+            "styleValue": {
+                "style": "NOWHERE_SIMPLEX"
+            }
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Barrens",
+    "landBiomes": [
+        "barrens"
+    ],
+    "seaBiomes": [
+        "void"
+    ],
+    "shoreBiomes": [
+        "barrens"
+    ],
+    "jigsawStructures": [{
+        "structure": "pillar",
+        "rarity": 1,
+        "separation": 0,
+        "spacing": 0,
+        "salt": 0,
+        "spreadType": "NOISE",
+        "style": {
+            "expression": "pillar"
+        }
+    }]
+}

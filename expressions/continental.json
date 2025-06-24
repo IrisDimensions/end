@@ -1,0 +1,10 @@
+{
+    "expression": "if (x*x + y*y > 1000000, noise(x, y), if(x*x + y*y < 10000, 0, if(x*x + y*y < 20000, noise(x, y), 0.9)))",
+    "functions": [{
+        "args": 2,
+        "name": "noise",
+        "styleValue": {
+            "style": "CELLULAR_IRIS_DOUBLE"
+        }
+    }]
+}

@@ -1,0 +1,28 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://volmit.com/iris-schema/irisjigsawmindistance.json",
+    "anyOf": [
+        {
+            "description": "Represents the min distance between jigsaw structure placements",
+            "type": "object",
+            "required": [
+                "structure",
+                "distance"
+            ],
+            "properties": {
+                "structure": {
+                    "type": "string",
+                    "$ref": "#/definitions/erzjigsaw-structures",
+                    "description": "structure\nThe structure to check against\n   \nIris Jigsaw Structure\n\nMust be a valid jigsaw-structures (use ctrl+space for auto complete!)"
+                },
+                "distance": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "distance\nThe min distance in blocks to a placed structure\nWARNING: The performance impact scales exponentially!\n   \nInteger\n\n    \n* Default Value is 0\n* Minimum allowed is 0"
+                }
+            }
+        },
+        {"type": "string"}
+    ],
+    "definitions": {"erzjigsaw-structures": {"enum": ["pillar"]}}
+}
