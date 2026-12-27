@@ -1,0 +1,17 @@
+{
+ "expression": "54*max(0,1-min(1,max(0,((r)-(141))/((443)-(141))))^1.15)+9*(mid-.5)*min(1,max(0,((r)-(430))/((380)-(430))))-2.4",
+ "variables": [
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-a/q/mid"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-a/q/r"
+   }
+  }
+ ]
+}

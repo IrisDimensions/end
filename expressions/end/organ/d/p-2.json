@@ -1,0 +1,17 @@
+{
+ "expression": "if(((h-top+300)%30>24)&&((h-top+300)%30<27),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/organ/d/top"
+   }
+  }
+ ]
+}

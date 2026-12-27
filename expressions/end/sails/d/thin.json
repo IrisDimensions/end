@@ -1,0 +1,58 @@
+{
+ "expression": "(3.2+4.8*((sin((gi)*12.9898+(gj)*78.233+226.314)*43758.5453+100000)%1))*(1-(fu/a)^2)^.5*(1-.55*up/high)*(1-.40*exp(0-((up-7)/5)^2))+1.0*(nnn((x)/12+89.55,(h)*0.02917+28.50,(z)/12+45.65)*2-1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/sails/d/a"
+   }
+  },
+  {
+   "name": "fu",
+   "styleValue": {
+    "expression": "end/sails/d/fu"
+   }
+  },
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/d/gi"
+   }
+  },
+  {
+   "name": "gj",
+   "styleValue": {
+    "expression": "end/sails/d/gj"
+   }
+  },
+  {
+   "name": "high",
+   "styleValue": {
+    "expression": "end/sails/d/high"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/d/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "expression": "cut-(8+max(0,h-6)*.30+5*(nnn((x)/26+106.86,(h)*0.02308+34.20,(z)/26+54.78)*2-1))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cut",
+   "styleValue": {
+    "expression": "end/rift/d/cut"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

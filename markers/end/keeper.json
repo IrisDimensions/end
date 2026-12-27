@@ -1,0 +1,6 @@
+{
+  "spawners": [
+    "end/keeper"
+  ],
+  "exhaustionChance": 1
+}

@@ -1,0 +1,11 @@
+{
+ "expression": "cr*.27",
+ "variables": [
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/shore/q/cr"
+   }
+  }
+ ]
+}

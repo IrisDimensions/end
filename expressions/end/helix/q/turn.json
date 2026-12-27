@@ -1,0 +1,41 @@
+{
+ "expression": "(atan2(az,ax)/6.28318530718+(if(((sin((cI)*12.9898+(cJ)*78.233+414.909)*43758.5453+100000)%1)<.5,1,-1)*(up/104+.05*sin(up/23)))+20)*k",
+ "variables": [
+  {
+   "name": "ax",
+   "styleValue": {
+    "expression": "end/helix/q/ax"
+   }
+  },
+  {
+   "name": "az",
+   "styleValue": {
+    "expression": "end/helix/q/az"
+   }
+  },
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/q/cj-"
+   }
+  },
+  {
+   "name": "k",
+   "styleValue": {
+    "expression": "end/helix/q/k"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/q/up"
+   }
+  }
+ ]
+}

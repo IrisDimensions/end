@@ -1,11 +1,14 @@
 {
-    "interpolator": {
-        "function": "NONE",
-        "horizontalScale": 1
-    },
-    "composite": [{
-        "style": {
-            "style": "FLAT"
-        }
-    }]
+ "seed": 1,
+ "interpolator": {
+  "function": "NONE",
+  "horizontalScale": 1
+ },
+ "composite": [
+  {
+   "style": {
+    "style": "FLAT"
+   }
+  }
+ ]
 }

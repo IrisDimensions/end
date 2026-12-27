@@ -1,0 +1,11 @@
+{
+ "expression": "(x)-sA",
+ "variables": [
+  {
+   "name": "sA",
+   "styleValue": {
+    "expression": "end/hours/d/sa-"
+   }
+  }
+ ]
+}

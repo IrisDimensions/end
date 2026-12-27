@@ -1,0 +1,35 @@
+{
+ "expression": "if((r>136)&&(r<290)&&(h>slab-2)&&((abs(side-3)<.9)||((tick<1.7)&&(r>156)&&(r<200))),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  },
+  {
+   "name": "side",
+   "styleValue": {
+    "expression": "end/end-c/d/side"
+   }
+  },
+  {
+   "name": "slab",
+   "styleValue": {
+    "expression": "end/end-c/d/slab"
+   }
+  },
+  {
+   "name": "tick",
+   "styleValue": {
+    "expression": "end/end-c/d/tick"
+   }
+  }
+ ]
+}

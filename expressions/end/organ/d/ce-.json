@@ -1,0 +1,17 @@
+{
+ "expression": "15.0-max(abs(cX),abs(cX)*.5+abs(cZ)*0.866025)",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/organ/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/organ/d/cz-"
+   }
+  }
+ ]
+}

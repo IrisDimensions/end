@@ -1,0 +1,17 @@
+{
+ "expression": "min(1,max(0,((r)-(79))/((116)-(79))))*(4+r*.058)*(min(1,max(0,((f)-(0))/((0.8)-(0))))^2.4*(1-min(1,max(0,((f)-(0.82))/((0.98)-(0.82))))))",
+ "variables": [
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/end-b/d/f"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-b/d/r"
+   }
+  }
+ ]
+}

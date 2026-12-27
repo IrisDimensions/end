@@ -1,0 +1,11 @@
+{
+ "expression": "if((up>-5),0,1)",
+ "variables": [
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/d/up"
+   }
+  }
+ ]
+}

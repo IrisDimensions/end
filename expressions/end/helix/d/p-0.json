@@ -1,0 +1,58 @@
+{
+ "expression": "if((strand>-2)&&(up>4)&&(abs((turn%1-.5)*6.28318530718/k*ar+1.2*(nnn((x)/12+141.48,(h)*0.08333+45.60,(z)/12+73.04)*2-1)+2.5)<max(1,fat*.22)),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "ar",
+   "styleValue": {
+    "expression": "end/helix/d/ar"
+   }
+  },
+  {
+   "name": "fat",
+   "styleValue": {
+    "expression": "end/helix/d/fat"
+   }
+  },
+  {
+   "name": "k",
+   "styleValue": {
+    "expression": "end/helix/d/k"
+   }
+  },
+  {
+   "name": "strand",
+   "styleValue": {
+    "expression": "end/helix/d/strand"
+   }
+  },
+  {
+   "name": "turn",
+   "styleValue": {
+    "expression": "end/helix/d/turn"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/d/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "expression": "max(-24,min(24,if(mass<0,-20,min(min(min(top-h,h-low),cE-slim+.9*(nnn((x)/16+72.24,(h)*0.01875+22.80,(z)/16+36.52)*2-1)),min(mouth,foot)))))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cE",
+   "styleValue": {
+    "expression": "end/organ/d/ce-"
+   }
+  },
+  {
+   "name": "foot",
+   "styleValue": {
+    "expression": "end/organ/d/foot"
+   }
+  },
+  {
+   "name": "low",
+   "styleValue": {
+    "expression": "end/organ/d/low"
+   }
+  },
+  {
+   "name": "mass",
+   "styleValue": {
+    "expression": "end/organ/d/mass"
+   }
+  },
+  {
+   "name": "mouth",
+   "styleValue": {
+    "expression": "end/organ/d/mouth"
+   }
+  },
+  {
+   "name": "slim",
+   "styleValue": {
+    "expression": "end/organ/d/slim"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/organ/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

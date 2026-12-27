@@ -1,0 +1,11 @@
+{
+ "expression": "((sin((floor(x/12)+floor(h/12)*31)*12.9898+(floor(z/12))*78.233+113.157)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  }
+ ]
+}

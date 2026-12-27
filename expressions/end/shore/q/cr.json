@@ -1,0 +1,17 @@
+{
+ "expression": "15+27*((sin((cI)*12.9898+(cJ)*78.233+113.157)*43758.5453+100000)%1)^1.5",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/shore/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/shore/q/cj-"
+   }
+  }
+ ]
+}

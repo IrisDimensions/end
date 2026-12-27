@@ -1,0 +1,23 @@
+{
+ "expression": "u-(gi+.5+(((sin((gi)*12.9898+(gj)*78.233+37.719)*43758.5453+100000)%1)-.5)*.18)*132",
+ "variables": [
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/q/gi"
+   }
+  },
+  {
+   "name": "gj",
+   "styleValue": {
+    "expression": "end/sails/q/gj"
+   }
+  },
+  {
+   "name": "u",
+   "styleValue": {
+    "expression": "end/sails/q/u"
+   }
+  }
+ ]
+}

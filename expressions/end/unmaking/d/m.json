@@ -1,0 +1,22 @@
+{
+ "expression": "min((min(uE-26,sqrt((x)^2+(z)^2)-1220)+30*(mmm((x)/84+1560.90,(z)/84+821.70)*2-1)+9*(mmm((x)/27+1578.21,(z)/27+830.83)*2-1)),((mmm((x)/250+20.31,(z)/250+9.13)*2-1)*.72+(mmm((x)/80+37.62,(z)/80+18.26)*2-1)*.24+.42)*180)",
+ "variables": [
+  {
+   "name": "uE",
+   "styleValue": {
+    "expression": "end/unmaking/d/ue-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

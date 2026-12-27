@@ -1,0 +1,23 @@
+{
+ "expression": "if((m<3)&&(pour>.1)&&(sheet>-1.5),0,1)",
+ "variables": [
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/falls/d/m"
+   }
+  },
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/d/pour"
+   }
+  },
+  {
+   "name": "sheet",
+   "styleValue": {
+    "expression": "end/falls/d/sheet"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "expression": "min(min(top-h,(m+5*(nnn((x)/24+89.55,(h)*0.04167+28.50,(z)/24+45.65)*2-1))),h-(top)+8+max(0,m)^.8*1.7*(1+.5*(nnn((x)/40+106.86,(h)*0.01000+34.20,(z)/40+54.78)*2-1)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/unmaking/d/m"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/unmaking/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

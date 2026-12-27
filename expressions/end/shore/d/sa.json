@@ -1,0 +1,29 @@
+{
+ "expression": "atan2(cZ,cX)*2.5+cI*3+cJ",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/shore/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/shore/d/cj-"
+   }
+  },
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/shore/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/shore/d/cz-"
+   }
+  }
+ ]
+}

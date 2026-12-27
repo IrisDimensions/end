@@ -1,0 +1,11 @@
+{
+ "expression": "lx-20",
+ "variables": [
+  {
+   "name": "lx",
+   "styleValue": {
+    "expression": "end/orrery/q/lx"
+   }
+  }
+ ]
+}

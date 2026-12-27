@@ -1,0 +1,29 @@
+{
+ "expression": "if(kd0=min(min(kd0,kd1),min(kd2,kd3)),0,if(kd1=min(min(kd0,kd1),min(kd2,kd3)),1,if(kd2=min(min(kd0,kd1),min(kd2,kd3)),2,3)))",
+ "variables": [
+  {
+   "name": "kd0",
+   "styleValue": {
+    "expression": "end/unmaking/d/kd0"
+   }
+  },
+  {
+   "name": "kd1",
+   "styleValue": {
+    "expression": "end/unmaking/d/kd1"
+   }
+  },
+  {
+   "name": "kd2",
+   "styleValue": {
+    "expression": "end/unmaking/d/kd2"
+   }
+  },
+  {
+   "name": "kd3",
+   "styleValue": {
+    "expression": "end/unmaking/d/kd3"
+   }
+  }
+ ]
+}

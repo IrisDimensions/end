@@ -1,0 +1,46 @@
+{
+ "expression": "min(min(4.2*pour+2.2*(nnn((x)/10+124.17,(h)*0.00500+39.90,(z)/10+63.91)*2-1)-abs(m+2+2*(nnn((x)/30+141.48,(h)*0.01000+45.60,(z)/30+73.04)*2-1)),top+.5-h-max(0,-m-1)*.9),h-top+len)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "len",
+   "styleValue": {
+    "expression": "end/falls/q/len"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/falls/q/m"
+   }
+  },
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/q/pour"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/falls/q/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "expression": "min(min(14+if(b2>0,min(1,max(0,((cos(a2*44))-(-0.2))/((0.35)-(-0.2))))*6.5-1,0)+.9*(nnn((x)/11+556.92,(h)*0.09091+182.40,(z)/11+292.16)*2-1)-abs(b2),5.2+1.1*(nnn((x)/12+730.02,(h)*0.08333+239.40,(z)/12+383.46)*2-1)*(q2<0)-abs(q2)),40*((nnn((x)/74+903.12,(h)*0.01351+296.40,(z)/74+474.76)*2-1)+.50)+4*(nnn((x)/10+1076.22,(h)*0.10000+353.40,(z)/10+566.06)*2-1))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "a2",
+   "styleValue": {
+    "expression": "end/orrery/d/a2"
+   }
+  },
+  {
+   "name": "b2",
+   "styleValue": {
+    "expression": "end/orrery/d/b2"
+   }
+  },
+  {
+   "name": "q2",
+   "styleValue": {
+    "expression": "end/orrery/d/q2"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

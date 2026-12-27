@@ -1,0 +1,58 @@
+{
+ "expression": "if(((sin((gi)*12.9898+(gj)*78.233+264.033)*43758.5453+100000)%1)<.55,sqrt(((fu-a*(((sin((gi)*12.9898+(gj)*78.233+301.752)*43758.5453+100000)%1)*.5))/1.25)^2+(up-high*(.36+.2*((sin((gi)*12.9898+(gj)*78.233+339.471)*43758.5453+100000)%1)))^2)-high*.17-1.5*(nnn((x)/11+193.41,(h)*0.09091+62.70,(z)/11+100.43)*2-1),99)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/sails/d/a"
+   }
+  },
+  {
+   "name": "fu",
+   "styleValue": {
+    "expression": "end/sails/d/fu"
+   }
+  },
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/d/gi"
+   }
+  },
+  {
+   "name": "gj",
+   "styleValue": {
+    "expression": "end/sails/d/gj"
+   }
+  },
+  {
+   "name": "high",
+   "styleValue": {
+    "expression": "end/sails/d/high"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/d/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

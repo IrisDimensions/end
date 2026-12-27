@@ -1,0 +1,17 @@
+{
+ "expression": "h-base",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "base",
+   "styleValue": {
+    "expression": "end/helix/q/base"
+   }
+  }
+ ]
+}

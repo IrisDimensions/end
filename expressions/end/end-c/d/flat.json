@@ -1,0 +1,11 @@
+{
+ "expression": "62.4+2*mid",
+ "variables": [
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-c/d/mid"
+   }
+  }
+ ]
+}

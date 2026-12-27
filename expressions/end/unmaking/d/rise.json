@@ -1,0 +1,29 @@
+{
+ "expression": "max(0,gone)*min(1,max(0,((mq)-(-60))/((20)-(-60))))*(1-min(1,max(0,((((floor((h)/12)+.5)*12))-(tq+10))/((tq+190)-(tq+10)))))*(((floor((h)/12)+.5)*12)>tq-60)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "gone",
+   "styleValue": {
+    "expression": "end/unmaking/d/gone"
+   }
+  },
+  {
+   "name": "mq",
+   "styleValue": {
+    "expression": "end/unmaking/d/mq"
+   }
+  },
+  {
+   "name": "tq",
+   "styleValue": {
+    "expression": "end/unmaking/d/tq"
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "expression": "if((cR+3*(nnn((x)/9+176.10,(h)*0.11111+57.00,(z)/9+91.30)*2-1)<cr*.42)&&(h>top-6),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/shore/d/cr-"
+   }
+  },
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/shore/d/cr"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/shore/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

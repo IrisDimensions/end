@@ -1,0 +1,77 @@
+{
+ "expression": "if(((g0>-2)&&(q0>1)&&(abs(b0-4.4)<1.2))||((g1>-2)&&(q1>1)&&(abs(b1-6.1)<1.2))||((g2>-2)&&(q2>1)&&(abs(b2-7.7)<1.2))||((g3>-2)&&(q3>1)&&(abs(b3-6.6)<1.2)),0,1)",
+ "variables": [
+  {
+   "name": "b0",
+   "styleValue": {
+    "expression": "end/orrery/d/b0"
+   }
+  },
+  {
+   "name": "b1",
+   "styleValue": {
+    "expression": "end/orrery/d/b1"
+   }
+  },
+  {
+   "name": "b2",
+   "styleValue": {
+    "expression": "end/orrery/d/b2"
+   }
+  },
+  {
+   "name": "b3",
+   "styleValue": {
+    "expression": "end/orrery/d/b3"
+   }
+  },
+  {
+   "name": "g0",
+   "styleValue": {
+    "expression": "end/orrery/d/g0"
+   }
+  },
+  {
+   "name": "g1",
+   "styleValue": {
+    "expression": "end/orrery/d/g1"
+   }
+  },
+  {
+   "name": "g2",
+   "styleValue": {
+    "expression": "end/orrery/d/g2"
+   }
+  },
+  {
+   "name": "g3",
+   "styleValue": {
+    "expression": "end/orrery/d/g3"
+   }
+  },
+  {
+   "name": "q0",
+   "styleValue": {
+    "expression": "end/orrery/d/q0"
+   }
+  },
+  {
+   "name": "q1",
+   "styleValue": {
+    "expression": "end/orrery/d/q1"
+   }
+  },
+  {
+   "name": "q2",
+   "styleValue": {
+    "expression": "end/orrery/d/q2"
+   }
+  },
+  {
+   "name": "q3",
+   "styleValue": {
+    "expression": "end/orrery/d/q3"
+   }
+  }
+ ]
+}

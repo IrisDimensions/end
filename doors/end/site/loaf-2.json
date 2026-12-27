@@ -1,0 +1,6 @@
+{
+  "markers": [
+    {"position": {"x": 10, "y": 5, "z": 35}, "marker": "end/keeper"},
+    {"position": {"x": 8, "y": 3, "z": 21}, "marker": "end/keeper"}
+  ]
+}

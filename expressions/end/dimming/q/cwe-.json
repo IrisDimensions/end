@@ -1,0 +1,35 @@
+{
+ "expression": "(min(min(if(cwK=0,9999,cwd0),if(cwK=1,9999,cwd1)),min(if(cwK=2,9999,cwd2),if(cwK=3,9999,cwd3)))-min(min(cwd0,cwd1),min(cwd2,cwd3)))*.5",
+ "variables": [
+  {
+   "name": "cwK",
+   "styleValue": {
+    "expression": "end/dimming/q/cwk-"
+   }
+  },
+  {
+   "name": "cwd0",
+   "styleValue": {
+    "expression": "end/dimming/q/cwd0"
+   }
+  },
+  {
+   "name": "cwd1",
+   "styleValue": {
+    "expression": "end/dimming/q/cwd1"
+   }
+  },
+  {
+   "name": "cwd2",
+   "styleValue": {
+    "expression": "end/dimming/q/cwd2"
+   }
+  },
+  {
+   "name": "cwd3",
+   "styleValue": {
+    "expression": "end/dimming/q/cwd3"
+   }
+  }
+ ]
+}

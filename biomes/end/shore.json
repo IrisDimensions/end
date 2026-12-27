@@ -1,0 +1,280 @@
+{
+ "name": "Starfall Shore",
+ "derivative": "minecraft:end_highlands",
+ "vanillaDerivative": "minecraft:end_highlands",
+ "color": "#efe6b8",
+ "layers": [
+  {
+   "palette": [
+    {
+     "block": "minecraft:end_stone"
+    }
+   ],
+   "minHeight": 1,
+   "maxHeight": 1,
+   "style": {
+    "style": "STATIC"
+   },
+   "zoom": 5
+  }
+ ],
+ "generators": [
+  {
+   "generator": "flat",
+   "min": 256,
+   "max": 256
+  }
+ ],
+ "ores": [
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:air"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 1,
+   "range": {
+    "min": 0,
+    "max": 4
+   },
+   "chanceStyle": {
+    "style": "FLAT"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:crying_obsidian"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 128,
+    "max": 238
+   },
+   "chanceStyle": {
+    "expression": "end/shore/d/p-0"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:obsidian",
+      "weight": 12
+     },
+     {
+      "block": "minecraft:tinted_glass"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 128,
+    "max": 238
+   },
+   "chanceStyle": {
+    "expression": "end/shore/d/p-1"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:crying_obsidian"
+     },
+     {
+      "block": "minecraft:obsidian",
+      "weight": 5
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 128,
+    "max": 208
+   },
+   "chanceStyle": {
+    "expression": "end/shore/d/p-2"
+   }
+  }
+ ],
+ "terrain3D": {
+  "seed": 5,
+  "amplitude": 128,
+  "horizontalScale": 64,
+  "verticalScale": 64,
+  "crackDepth": 128,
+  "crackWidth": 32,
+  "crackScale": 64,
+  "minimumSlope": 0,
+  "slopeFade": 1,
+  "fluidClearance": 0,
+  "fluidFade": 1,
+  "densityStyle": {
+   "expression": "end/shore/land"
+  },
+  "crackStyle": {
+   "expression": "end/shore/rift"
+  }
+ },
+ "decorators": [
+  {
+   "chance": 0.0016,
+   "palette": [
+    {
+     "block": "minecraft:end_rod",
+     "data": {
+      "facing": "up"
+     }
+    }
+   ],
+   "style": {
+    "style": "STATIC",
+    "zoom": 1.0
+   },
+   "stackMin": 1,
+   "stackMax": 1,
+   "whitelist": [
+    {
+     "block": "minecraft:end_stone"
+    },
+    {
+     "block": "minecraft:end_stone_bricks"
+    },
+    {
+     "block": "minecraft:purpur_block"
+    }
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "place": [
+    "end/shard/2",
+    "end/shard/3",
+    "end/shard/4"
+   ],
+   "chance": 0.8,
+   "density": 2,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": -5,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "groundWhitelist": [
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian"
+   ]
+  },
+  {
+   "place": [
+    "end/shard/3",
+    "end/shard/4"
+   ],
+   "chance": 0.06,
+   "density": 1,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": -5,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "groundWhitelist": [
+    "minecraft:end_stone"
+   ]
+  },
+  {
+   "place": [
+    "end/plant/1",
+    "end/plant/2",
+    "end/plant/3",
+    "end/plant/4",
+    "end/plant/5",
+    "end/plant/6"
+   ],
+   "chance": 0.16,
+   "density": 1,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "groundWhitelist": [
+    "minecraft:end_stone"
+   ],
+   "chanceStyle": {
+    "expression": "v/far1050"
+   }
+  }
+ ],
+ "customDerivitives": [
+  {
+   "id": "end_shore",
+   "temperature": 0.5,
+   "humidity": 0.0,
+   "downfallType": "none",
+   "skyColor": "#4a3f78",
+   "fogColor": "#4a3f78",
+   "waterColor": "#62529e",
+   "waterFogColor": "#22149e",
+   "grassColor": "#8f7fb0",
+   "foliageColor": "#8f7fb0",
+   "ambientParticle": {
+    "particle": "minecraft:end_rod",
+    "rarity": 260
+   },
+   "spawnRarity": 1,
+   "spawns": [
+    {
+     "type": "minecraft:enderman",
+     "minCount": 1,
+     "maxCount": 4,
+     "weight": 10,
+     "group": "MONSTER"
+    }
+   ]
+  }
+ ]
+}

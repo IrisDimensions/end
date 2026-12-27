@@ -1,0 +1,23 @@
+{
+ "expression": "sqrt(max(0,cr*cr+y0*y0-q2*q2))-150",
+ "variables": [
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/orrery/d/cr"
+   }
+  },
+  {
+   "name": "q2",
+   "styleValue": {
+    "expression": "end/orrery/d/q2"
+   }
+  },
+  {
+   "name": "y0",
+   "styleValue": {
+    "expression": "end/orrery/d/y0"
+   }
+  }
+ ]
+}

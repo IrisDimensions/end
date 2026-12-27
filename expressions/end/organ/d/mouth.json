@@ -1,0 +1,29 @@
+{
+ "expression": "if(hr<.42,99,max(cR-8.2,top-26-h))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/organ/d/cr-"
+   }
+  },
+  {
+   "name": "hr",
+   "styleValue": {
+    "expression": "end/organ/d/hr"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/organ/d/top"
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "expression": "floor(turn)%k",
+ "variables": [
+  {
+   "name": "k",
+   "styleValue": {
+    "expression": "end/helix/d/k"
+   }
+  },
+  {
+   "name": "turn",
+   "styleValue": {
+    "expression": "end/helix/d/turn"
+   }
+  }
+ ]
+}

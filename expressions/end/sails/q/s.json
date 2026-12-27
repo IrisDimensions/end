@@ -1,0 +1,17 @@
+{
+ "expression": "min(1,max(0,(fu/a+1)/2))",
+ "variables": [
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/sails/q/a"
+   }
+  },
+  {
+   "name": "fu",
+   "styleValue": {
+    "expression": "end/sails/q/fu"
+   }
+  }
+ ]
+}

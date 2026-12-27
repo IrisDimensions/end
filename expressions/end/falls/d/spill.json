@@ -1,0 +1,17 @@
+{
+ "expression": "pour*min(1,max(0,((m)-(34))/((14)-(34))))",
+ "variables": [
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/falls/d/m"
+   }
+  },
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/d/pour"
+   }
+  }
+ ]
+}

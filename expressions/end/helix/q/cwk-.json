@@ -1,0 +1,29 @@
+{
+ "expression": "if(cwd0=min(min(cwd0,cwd1),min(cwd2,cwd3)),0,if(cwd1=min(min(cwd0,cwd1),min(cwd2,cwd3)),1,if(cwd2=min(min(cwd0,cwd1),min(cwd2,cwd3)),2,3)))",
+ "variables": [
+  {
+   "name": "cwd0",
+   "styleValue": {
+    "expression": "end/helix/q/cwd0"
+   }
+  },
+  {
+   "name": "cwd1",
+   "styleValue": {
+    "expression": "end/helix/q/cwd1"
+   }
+  },
+  {
+   "name": "cwd2",
+   "styleValue": {
+    "expression": "end/helix/q/cwd2"
+   }
+  },
+  {
+   "name": "cwd3",
+   "styleValue": {
+    "expression": "end/helix/q/cwd3"
+   }
+  }
+ ]
+}

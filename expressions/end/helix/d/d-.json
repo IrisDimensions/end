@@ -1,0 +1,40 @@
+{
+ "expression": "max(-24,min(24,(max(strand,min(min(top-h,m),h-(top)+4+max(0,m)*(.95+.5*(nnn((x)/30+106.86,(h)*0.01333+34.20,(z)/30+54.78)*2-1))))+max(6-abs((strand)-(min(min(top-h,m),h-(top)+4+max(0,m)*(.95+.5*(nnn((x)/30+106.86,(h)*0.01333+34.20,(z)/30+54.78)*2-1))))),0)^2/24)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/helix/d/m"
+   }
+  },
+  {
+   "name": "strand",
+   "styleValue": {
+    "expression": "end/helix/d/strand"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/helix/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

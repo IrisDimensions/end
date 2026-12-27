@@ -1,0 +1,23 @@
+{
+ "expression": "52+66*((sin((i)*12.9898+(cI*5+cJ)*78.233+226.314)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/dimming/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/dimming/d/cj-"
+   }
+  },
+  {
+   "name": "i",
+   "styleValue": {
+    "expression": "end/dimming/d/i"
+   }
+  }
+ ]
+}

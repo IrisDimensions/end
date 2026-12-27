@@ -1,0 +1,17 @@
+{
+ "expression": "(sJ+.5+(((sin((sI)*12.9898+(sJ)*78.233+75.438)*43758.5453+100000)%1)-.5)*0.72)*62",
+ "variables": [
+  {
+   "name": "sI",
+   "styleValue": {
+    "expression": "end/hours/d/si-"
+   }
+  },
+  {
+   "name": "sJ",
+   "styleValue": {
+    "expression": "end/hours/d/sj-"
+   }
+  }
+ ]
+}

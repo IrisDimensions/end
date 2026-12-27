@@ -1,0 +1,17 @@
+{
+ "expression": "(wJ+.5+(((sin((wI)*12.9898+(wJ)*78.233+75.438)*43758.5453+100000)%1)-.5)*0.35)*640",
+ "variables": [
+  {
+   "name": "wI",
+   "styleValue": {
+    "expression": "end/unmaking/q/wi-"
+   }
+  },
+  {
+   "name": "wJ",
+   "styleValue": {
+    "expression": "end/unmaking/q/wj-"
+   }
+  }
+ ]
+}

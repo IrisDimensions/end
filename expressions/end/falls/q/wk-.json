@@ -1,0 +1,29 @@
+{
+ "expression": "if(wd0=min(min(wd0,wd1),min(wd2,wd3)),0,if(wd1=min(min(wd0,wd1),min(wd2,wd3)),1,if(wd2=min(min(wd0,wd1),min(wd2,wd3)),2,3)))",
+ "variables": [
+  {
+   "name": "wd0",
+   "styleValue": {
+    "expression": "end/falls/q/wd0"
+   }
+  },
+  {
+   "name": "wd1",
+   "styleValue": {
+    "expression": "end/falls/q/wd1"
+   }
+  },
+  {
+   "name": "wd2",
+   "styleValue": {
+    "expression": "end/falls/q/wd2"
+   }
+  },
+  {
+   "name": "wd3",
+   "styleValue": {
+    "expression": "end/falls/q/wd3"
+   }
+  }
+ ]
+}

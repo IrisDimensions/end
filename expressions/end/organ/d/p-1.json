@@ -1,0 +1,23 @@
+{
+ "expression": "if((h>top-4.5)||(h<low+4),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "low",
+   "styleValue": {
+    "expression": "end/organ/d/low"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/organ/d/top"
+   }
+  }
+ ]
+}

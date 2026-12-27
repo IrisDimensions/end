@@ -1,0 +1,29 @@
+{
+ "expression": "cx0*cx0+cz0*cz0<cx1*cx1+cz1*cz1",
+ "variables": [
+  {
+   "name": "cx0",
+   "styleValue": {
+    "expression": "end/organ/q/cx0"
+   }
+  },
+  {
+   "name": "cx1",
+   "styleValue": {
+    "expression": "end/organ/q/cx1"
+   }
+  },
+  {
+   "name": "cz0",
+   "styleValue": {
+    "expression": "end/organ/q/cz0"
+   }
+  },
+  {
+   "name": "cz1",
+   "styleValue": {
+    "expression": "end/organ/q/cz1"
+   }
+  }
+ ]
+}

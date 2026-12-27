@@ -1,0 +1,17 @@
+{
+ "expression": "floor(o/60+(gi%2)*.5)",
+ "variables": [
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/q/gi"
+   }
+  },
+  {
+   "name": "o",
+   "styleValue": {
+    "expression": "end/sails/q/o"
+   }
+  }
+ ]
+}

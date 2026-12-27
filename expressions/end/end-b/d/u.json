@@ -1,0 +1,29 @@
+{
+ "expression": "min(1,max(0,bowl+4-h)/(92+fang+min(1,max(0,((r)-(80))/((221)-(80))))*36))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "bowl",
+   "styleValue": {
+    "expression": "end/end-b/d/bowl"
+   }
+  },
+  {
+   "name": "fang",
+   "styleValue": {
+    "expression": "end/end-b/d/fang"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-b/d/r"
+   }
+  }
+ ]
+}

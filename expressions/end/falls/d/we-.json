@@ -1,0 +1,35 @@
+{
+ "expression": "(min(min(if(wK=0,9999,wd0),if(wK=1,9999,wd1)),min(if(wK=2,9999,wd2),if(wK=3,9999,wd3)))-min(min(wd0,wd1),min(wd2,wd3)))*.5",
+ "variables": [
+  {
+   "name": "wK",
+   "styleValue": {
+    "expression": "end/falls/d/wk-"
+   }
+  },
+  {
+   "name": "wd0",
+   "styleValue": {
+    "expression": "end/falls/d/wd0"
+   }
+  },
+  {
+   "name": "wd1",
+   "styleValue": {
+    "expression": "end/falls/d/wd1"
+   }
+  },
+  {
+   "name": "wd2",
+   "styleValue": {
+    "expression": "end/falls/d/wd2"
+   }
+  },
+  {
+   "name": "wd3",
+   "styleValue": {
+    "expression": "end/falls/d/wd3"
+   }
+  }
+ ]
+}

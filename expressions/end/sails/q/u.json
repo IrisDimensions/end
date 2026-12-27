@@ -1,0 +1,14 @@
+{
+ "expression": "(x*.88+z*.47)+14*(mmm((x)/180+141.48,(z)/180+73.04)*2-1)",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

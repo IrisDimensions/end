@@ -1,0 +1,47 @@
+{
+ "expression": "min(flat-h,(150+9*(big-.5))*(1-u^1.45)-r-9*min(1,max(0,((u)-(0.8))/((1)-(0.8))))+min(1,max(0,((62-h)-(5))/((30)-(5))))*(1-u)*(13*cos(5*t+h*.07)+5*cos(11*t-h*.06))+5*(fine-.5))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "big",
+   "styleValue": {
+    "expression": "end/end-a/d/big"
+   }
+  },
+  {
+   "name": "fine",
+   "styleValue": {
+    "expression": "end/end-a/d/fine"
+   }
+  },
+  {
+   "name": "flat",
+   "styleValue": {
+    "expression": "end/end-a/d/flat"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-a/d/r"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/end-a/d/t"
+   }
+  },
+  {
+   "name": "u",
+   "styleValue": {
+    "expression": "end/end-a/d/u"
+   }
+  }
+ ]
+}

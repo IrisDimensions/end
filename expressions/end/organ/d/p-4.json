@@ -1,0 +1,11 @@
+{
+ "expression": "if(hr<.52,0,1)",
+ "variables": [
+  {
+   "name": "hr",
+   "styleValue": {
+    "expression": "end/organ/d/hr"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "62+(n-1)*4.6+(r-166)*(((sin(n*12.9+1)*4375.85+10000)%1)-.35)*.17+(a%1-.5)*(((sin(n*4.7+1)*4375.85+10000)%1)-.5)*19",
+ "variables": [
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/end-c/q/a"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/end-c/q/n"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/q/r"
+   }
+  }
+ ]
+}

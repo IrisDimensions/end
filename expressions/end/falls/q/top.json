@@ -1,0 +1,29 @@
+{
+ "expression": "-14+11*(floor(t)+(min(1,max(0,((f)-(0.8))/((0.97)-(0.8))))^2*(3-2*min(1,max(0,((f)-(0.8))/((0.97)-(0.8)))))))+2.6*(1-min(1,max(0,((f)-(0.05))/((0.12)-(0.05)))))*basin+2.2*min(1,max(0,((f)-(0.55))/((0.8)-(0.55))))-1.6*spill",
+ "variables": [
+  {
+   "name": "basin",
+   "styleValue": {
+    "expression": "end/falls/q/basin"
+   }
+  },
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/falls/q/f"
+   }
+  },
+  {
+   "name": "spill",
+   "styleValue": {
+    "expression": "end/falls/q/spill"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/falls/q/t"
+   }
+  }
+ ]
+}

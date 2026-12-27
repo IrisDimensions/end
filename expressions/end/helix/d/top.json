@@ -1,0 +1,28 @@
+{
+ "expression": "base+3.5*(mmm((x)/40+89.55,(z)/40+45.65)*2-1)+7*exp(0-(cR/22)^2)",
+ "variables": [
+  {
+   "name": "base",
+   "styleValue": {
+    "expression": "end/helix/d/base"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/helix/d/cr-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

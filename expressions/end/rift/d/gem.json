@@ -1,0 +1,53 @@
+{
+ "expression": "if((near>24)||(m<4)||(((sin((cI)*12.9898+(cJ)*78.233+301.752)*43758.5453+100000)%1)<.12),-20,min(5.5+6*((sin((cI)*12.9898+(cJ)*78.233+339.471)*43758.5453+100000)%1),(long-abs(t))*.42)-max(abs(p1),max(abs(p1*.5+p2*.866),abs(p1*.5-p2*.866))))",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/rift/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/rift/d/cj-"
+   }
+  },
+  {
+   "name": "long",
+   "styleValue": {
+    "expression": "end/rift/d/long"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/rift/d/m"
+   }
+  },
+  {
+   "name": "near",
+   "styleValue": {
+    "expression": "end/rift/d/near"
+   }
+  },
+  {
+   "name": "p1",
+   "styleValue": {
+    "expression": "end/rift/d/p1"
+   }
+  },
+  {
+   "name": "p2",
+   "styleValue": {
+    "expression": "end/rift/d/p2"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/rift/d/t"
+   }
+  }
+ ]
+}

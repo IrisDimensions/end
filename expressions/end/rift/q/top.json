@@ -1,0 +1,22 @@
+{
+ "expression": "64+9*(mmm((x)/140+124.17,(z)/140+63.91)*2-1)+3*(mmm((x)/36+141.48,(z)/36+73.04)*2-1)+7*exp(0-((wall-4)/9)^2)",
+ "variables": [
+  {
+   "name": "wall",
+   "styleValue": {
+    "expression": "end/rift/q/wall"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "expression": "5+floor(((sin((cI)*12.9898+(cJ)*78.233+150.876)*43758.5453+100000)%1)*4)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/dimming/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/dimming/q/cj-"
+   }
+  }
+ ]
+}

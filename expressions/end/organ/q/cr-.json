@@ -1,0 +1,17 @@
+{
+ "expression": "sqrt(cX*cX+cZ*cZ)",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/organ/q/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/organ/q/cz-"
+   }
+  }
+ ]
+}

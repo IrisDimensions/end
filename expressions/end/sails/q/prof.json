@@ -1,0 +1,11 @@
+{
+ "expression": "s^.62*(1-s)^.30*1.62",
+ "variables": [
+  {
+   "name": "s",
+   "styleValue": {
+    "expression": "end/sails/q/s"
+   }
+  }
+ ]
+}

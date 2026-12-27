@@ -1,0 +1,37 @@
+{
+ "expression": "min(edge,((mmm((x)/260+20.31,(z)/260+9.13)*2-1)*.72+(mmm((x)/70+37.62,(z)/70+18.26)*2-1)*.22+.34)*180)+4*(nnn((x)/22+54.93,(h)*0.04545+17.10,(z)/22+27.39)*2-1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "edge",
+   "styleValue": {
+    "expression": "end/sails/q/edge"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  },
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "expression": "lz+10",
+ "variables": [
+  {
+   "name": "lz",
+   "styleValue": {
+    "expression": "end/orrery/q/lz"
+   }
+  }
+ ]
+}

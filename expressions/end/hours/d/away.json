@@ -1,0 +1,23 @@
+{
+ "expression": "(min(uE-26,sqrt((sA)^2+(sB)^2)-1220))",
+ "variables": [
+  {
+   "name": "sA",
+   "styleValue": {
+    "expression": "end/hours/d/sa-"
+   }
+  },
+  {
+   "name": "sB",
+   "styleValue": {
+    "expression": "end/hours/d/sb-"
+   }
+  },
+  {
+   "name": "uE",
+   "styleValue": {
+    "expression": "end/hours/d/ue-"
+   }
+  }
+ ]
+}

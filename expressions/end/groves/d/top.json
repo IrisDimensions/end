@@ -1,0 +1,22 @@
+{
+ "expression": "6+7*(floor(lift)+(min(1,max(0,((lift%1)-(0.62))/((0.98)-(0.62))))^2*(3-2*min(1,max(0,((lift%1)-(0.62))/((0.98)-(0.62)))))))+1.2*(mmm((x)/22+106.86,(z)/22+54.78)*2-1)",
+ "variables": [
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/groves/d/lift"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

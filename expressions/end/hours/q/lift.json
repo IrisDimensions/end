@@ -1,0 +1,23 @@
+{
+ "expression": "far^1.2*(((sin((sI)*12.9898+(sJ)*78.233+113.157)*43758.5453+100000)%1)-.40)*170",
+ "variables": [
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/q/far"
+   }
+  },
+  {
+   "name": "sI",
+   "styleValue": {
+    "expression": "end/hours/q/si-"
+   }
+  },
+  {
+   "name": "sJ",
+   "styleValue": {
+    "expression": "end/hours/q/sj-"
+   }
+  }
+ ]
+}

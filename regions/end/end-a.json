@@ -1,0 +1,12 @@
+{
+ "name": "Galaxy",
+ "landBiomes": [
+  "end/end-a"
+ ],
+ "seaBiomes": [
+  "end/end-a"
+ ],
+ "shoreBiomes": [
+  "end/end-a"
+ ]
+}

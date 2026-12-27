@@ -1,0 +1,40 @@
+{
+ "expression": "8-floor(max(0,mass)*9+max(0,(mmm((cA)/110+54.93,(cB)/110+27.39)*2-1)+.2)*13+hr*1.8)*7",
+ "variables": [
+  {
+   "name": "cA",
+   "styleValue": {
+    "expression": "end/organ/q/ca-"
+   }
+  },
+  {
+   "name": "cB",
+   "styleValue": {
+    "expression": "end/organ/q/cb-"
+   }
+  },
+  {
+   "name": "hr",
+   "styleValue": {
+    "expression": "end/organ/q/hr"
+   }
+  },
+  {
+   "name": "mass",
+   "styleValue": {
+    "expression": "end/organ/q/mass"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

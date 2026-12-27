@@ -1,0 +1,34 @@
+{
+ "expression": "(if(r<800,floor(8.9999*sss(3.5,7.5)),if(r<1194,9,10+floor(((sin((wI)*12.9898+(wJ)*78.233+339.471)*43758.5453+100000)%1)*10)))+.5)/20",
+ "variables": [
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/pick/d/r"
+   }
+  },
+  {
+   "name": "wI",
+   "styleValue": {
+    "expression": "end/pick/d/wi-"
+   }
+  },
+  {
+   "name": "wJ",
+   "styleValue": {
+    "expression": "end/pick/d/wj-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "sss",
+   "args": 2,
+   "styleValue": {
+    "style": "STATIC",
+    "seed": 13,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

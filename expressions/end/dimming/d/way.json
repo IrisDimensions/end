@@ -1,0 +1,35 @@
+{
+ "expression": "pit+12+9*sin(min(1,max(0,s))*3.1)-(pit+10)*max(0,s-.25)^1.7*(1.0+.6*((sin((i)*12.9898+(cI+cJ*3)*78.233+264.033)*43758.5453+100000)%1))",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/dimming/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/dimming/d/cj-"
+   }
+  },
+  {
+   "name": "i",
+   "styleValue": {
+    "expression": "end/dimming/d/i"
+   }
+  },
+  {
+   "name": "pit",
+   "styleValue": {
+    "expression": "end/dimming/d/pit"
+   }
+  },
+  {
+   "name": "s",
+   "styleValue": {
+    "expression": "end/dimming/d/s"
+   }
+  }
+ ]
+}

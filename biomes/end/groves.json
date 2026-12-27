@@ -1,0 +1,237 @@
+{
+ "name": "Violet Groves",
+ "derivative": "minecraft:end_highlands",
+ "vanillaDerivative": "minecraft:end_highlands",
+ "color": "#c06ae0",
+ "layers": [
+  {
+   "palette": [
+    {
+     "block": "minecraft:end_stone"
+    }
+   ],
+   "minHeight": 1,
+   "maxHeight": 1,
+   "style": {
+    "style": "STATIC"
+   },
+   "zoom": 5
+  }
+ ],
+ "generators": [
+  {
+   "generator": "flat",
+   "min": 256,
+   "max": 256
+  }
+ ],
+ "ores": [
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:air"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 1,
+   "range": {
+    "min": 0,
+    "max": 4
+   },
+   "chanceStyle": {
+    "style": "FLAT"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:purpur_block"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 128,
+    "max": 258
+   },
+   "chanceStyle": {
+    "expression": "end/groves/d/p-0"
+   }
+  }
+ ],
+ "terrain3D": {
+  "seed": 5,
+  "amplitude": 128,
+  "horizontalScale": 64,
+  "verticalScale": 64,
+  "crackDepth": 128,
+  "crackWidth": 32,
+  "crackScale": 64,
+  "minimumSlope": 0,
+  "slopeFade": 1,
+  "fluidClearance": 0,
+  "fluidFade": 1,
+  "densityStyle": {
+   "expression": "end/groves/land"
+  },
+  "crackStyle": {
+   "expression": "end/groves/rift"
+  }
+ },
+ "decorators": [
+  {
+   "chance": 0.012,
+   "palette": [
+    {
+     "block": "minecraft:end_rod",
+     "data": {
+      "facing": "up"
+     }
+    }
+   ],
+   "style": {
+    "style": "STATIC",
+    "zoom": 1.0
+   },
+   "stackMin": 1,
+   "stackMax": 2,
+   "whitelist": [
+    {
+     "block": "minecraft:end_stone"
+    },
+    {
+     "block": "minecraft:purpur_block"
+    }
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "place": [
+    "end/chorus/1",
+    "end/chorus/2",
+    "end/chorus/3",
+    "end/chorus/4"
+   ],
+   "chance": 0.75,
+   "density": 1,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": -7,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "separation": 34,
+   "groundWhitelist": [
+    "minecraft:end_stone",
+    "minecraft:purpur_block"
+   ],
+   "slopeCondition": {
+    "minimumSlope": 0,
+    "maximumSlope": 1.2
+   }
+  },
+  {
+   "place": [
+    "end/coil/1",
+    "end/coil/2",
+    "end/coil/3",
+    "end/coil/4",
+    "end/coil/5"
+   ],
+   "chance": 0.8,
+   "density": 1,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": -10,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "separation": 26,
+   "groundWhitelist": [
+    "minecraft:end_stone",
+    "minecraft:purpur_block"
+   ],
+   "slopeCondition": {
+    "minimumSlope": 0,
+    "maximumSlope": 1.2
+   }
+  },
+  {
+   "place": [
+    "end/plant/1",
+    "end/plant/2",
+    "end/plant/3",
+    "end/plant/4",
+    "end/plant/5",
+    "end/plant/6"
+   ],
+   "chance": 0.6,
+   "density": 2,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "groundWhitelist": [
+    "minecraft:end_stone"
+   ]
+  }
+ ],
+ "customDerivitives": [
+  {
+   "id": "end_groves",
+   "temperature": 0.5,
+   "humidity": 0.0,
+   "downfallType": "none",
+   "skyColor": "#5a1f78",
+   "fogColor": "#5a1f78",
+   "waterColor": "#62529e",
+   "waterFogColor": "#22149e",
+   "grassColor": "#8f7fb0",
+   "foliageColor": "#8f7fb0",
+   "ambientParticle": {
+    "particle": "minecraft:witch",
+    "rarity": 140
+   },
+   "spawnRarity": 1,
+   "spawns": [
+    {
+     "type": "minecraft:enderman",
+     "minCount": 1,
+     "maxCount": 4,
+     "weight": 10,
+     "group": "MONSTER"
+    }
+   ]
+  }
+ ]
+}

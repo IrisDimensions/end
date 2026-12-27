@@ -1,0 +1,17 @@
+{
+ "expression": "if(cR<cr,-.46*cr*(1-(cR/cr)^2),0)+cr*.19*exp(0-((cR-cr*1.08)/(cr*.22))^2)",
+ "variables": [
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/shore/q/cr-"
+   }
+  },
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/shore/q/cr"
+   }
+  }
+ ]
+}

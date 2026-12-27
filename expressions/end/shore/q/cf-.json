@@ -1,0 +1,17 @@
+{
+ "expression": "204+0-(min(sqrt(((x-(cX*0.92106-cZ*0.38942)))^2+((z-(cX*0.38942+cZ*0.92106)))^2)-1005,1170-sqrt(((x-(cX*0.92106-cZ*0.38942)))^2+((z-(cX*0.38942+cZ*0.92106)))^2)))",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/shore/q/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/shore/q/cz-"
+   }
+  }
+ ]
+}

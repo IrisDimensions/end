@@ -1,0 +1,35 @@
+{
+ "expression": "max(0,if(up>0,1-up/end,1+up/94))^.55*(8.6+2.4*((sin((which)*12.9898+(cI*3+cJ)*78.233+226.314)*43758.5453+100000)%1))*(1-.72*exp(0-((up-end*.55)/5)^2)*(((sin((cI)*12.9898+(cJ)*78.233+452.628)*43758.5453+100000)%1)<.4))",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/d/cj-"
+   }
+  },
+  {
+   "name": "end",
+   "styleValue": {
+    "expression": "end/helix/d/end"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/d/up"
+   }
+  },
+  {
+   "name": "which",
+   "styleValue": {
+    "expression": "end/helix/d/which"
+   }
+  }
+ ]
+}

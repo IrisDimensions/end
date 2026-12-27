@@ -1,0 +1,40 @@
+{
+ "expression": "if((h>top-2)&&(r>19)&&(r<231)&&(abs(f-.80+.02*(nnn((x)/12+349.20,(h)*0.08333+114.00,(z)/12+182.60)*2-1))*.23*r<.9+r*.004),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/end-b/d/f"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-b/d/r"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/end-b/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

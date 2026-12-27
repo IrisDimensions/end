@@ -1,0 +1,22 @@
+{
+  "family": "end/site/snail",
+  "maxSizeChunks": 6,
+  "loot": [
+    "end/stores"
+  ],
+  "layout": {
+    "apart": 120,
+    "site": {
+      "ground": "KEEP",
+      "maxSlope": 0.15,
+      "center": [
+        {
+          "place": [
+            "end/site/snail-2"
+          ],
+          "sink": 1
+        }
+      ]
+    }
+  }
+}

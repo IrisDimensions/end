@@ -1,0 +1,17 @@
+{
+ "expression": "if((tongue>-1)&&(abs(z)<2.6)&&(x<95)&&(h>46)&&(h<62.5)&&(h>46+max(0,94-x)*.68),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "tongue",
+   "styleValue": {
+    "expression": "end/end-b/d/tongue"
+   }
+  }
+ ]
+}

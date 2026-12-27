@@ -1,0 +1,22 @@
+{
+ "expression": "((nnn((x)/11+228.03,(h)*0.09091+74.10,(z)/11+118.69)*2-1)*.5+.5)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "h-(26+50*((sin((cI)*12.9898+(cJ)*78.233+226.314)*43758.5453+100000)%1))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/rift/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/rift/q/cj-"
+   }
+  }
+ ]
+}

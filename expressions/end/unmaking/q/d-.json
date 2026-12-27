@@ -1,0 +1,23 @@
+{
+ "expression": "max(-24,min(24,if(gone<.10,mass,cube)))",
+ "variables": [
+  {
+   "name": "cube",
+   "styleValue": {
+    "expression": "end/unmaking/q/cube"
+   }
+  },
+  {
+   "name": "gone",
+   "styleValue": {
+    "expression": "end/unmaking/q/gone"
+   }
+  },
+  {
+   "name": "mass",
+   "styleValue": {
+    "expression": "end/unmaking/q/mass"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Starfall Shore",
+ "landBiomes": [
+  "end/shore"
+ ],
+ "seaBiomes": [
+  "end/shore"
+ ],
+ "shoreBiomes": [
+  "end/shore"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "expression": "max(sq*.80+1.4*(nnn((x)/6+245.34,(h)*0.16667+79.80,(z)/6+127.82)*2-1)-sqrt(cX*cX+cZ*cZ+sy*sy),min(sq*2.1-sqrt(cR*cR+sy*sy*.6),2.2+sq*.34*(1-cR/(sq*2.1))-abs(sin(sa))*cR/2.5-abs(sy-cR*.62)*.75))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/shore/d/cr-"
+   }
+  },
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/shore/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/shore/d/cz-"
+   }
+  },
+  {
+   "name": "sa",
+   "styleValue": {
+    "expression": "end/shore/d/sa"
+   }
+  },
+  {
+   "name": "sq",
+   "styleValue": {
+    "expression": "end/shore/d/sq"
+   }
+  },
+  {
+   "name": "sy",
+   "styleValue": {
+    "expression": "end/shore/d/sy"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

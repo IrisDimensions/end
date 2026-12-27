@@ -1,0 +1,14 @@
+{
+ "expression": "(z*.88-x*.47)+20*(mmm((x)/220+158.79,(z)/220+82.17)*2-1)",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

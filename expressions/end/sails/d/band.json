@@ -1,0 +1,28 @@
+{
+ "expression": "((h+.10*u+3*(nnn((x)/70+176.10,(h)*0.01429+57.00,(z)/70+91.30)*2-1))/15+100)%1",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "u",
+   "styleValue": {
+    "expression": "end/sails/d/u"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

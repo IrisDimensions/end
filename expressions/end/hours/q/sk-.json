@@ -1,0 +1,29 @@
+{
+ "expression": "if(sd0=min(min(sd0,sd1),min(sd2,sd3)),0,if(sd1=min(min(sd0,sd1),min(sd2,sd3)),1,if(sd2=min(min(sd0,sd1),min(sd2,sd3)),2,3)))",
+ "variables": [
+  {
+   "name": "sd0",
+   "styleValue": {
+    "expression": "end/hours/q/sd0"
+   }
+  },
+  {
+   "name": "sd1",
+   "styleValue": {
+    "expression": "end/hours/q/sd1"
+   }
+  },
+  {
+   "name": "sd2",
+   "styleValue": {
+    "expression": "end/hours/q/sd2"
+   }
+  },
+  {
+   "name": "sd3",
+   "styleValue": {
+    "expression": "end/hours/q/sd3"
+   }
+  }
+ ]
+}

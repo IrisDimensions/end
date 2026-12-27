@@ -1,0 +1,29 @@
+{
+ "expression": "tall*(1-.36*((sin((which)*12.9898+(cI+cJ*7)*78.233+188.595)*43758.5453+100000)%1)*(which>0))",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/d/cj-"
+   }
+  },
+  {
+   "name": "tall",
+   "styleValue": {
+    "expression": "end/helix/d/tall"
+   }
+  },
+  {
+   "name": "which",
+   "styleValue": {
+    "expression": "end/helix/d/which"
+   }
+  }
+ ]
+}

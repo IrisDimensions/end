@@ -1,0 +1,22 @@
+{
+ "expression": "if((h<-52+30*(nnn((x)/26+1266.63,(h)*0.03846+416.10,(z)/26+666.49)*2-1)+12*(nnn((x)/9+1283.94,(h)*0.11111+421.80,(z)/9+675.62)*2-1)),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

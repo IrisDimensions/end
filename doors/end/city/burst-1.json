@@ -1,0 +1,28 @@
+{
+  "markers": [
+    {"position": {"x": 34, "y": 47, "z": 47}, "marker": "end/keeper"},
+    {"position": {"x": 35, "y": 47, "z": 46}, "marker": "end/keeper"},
+    {"position": {"x": 39, "y": 21, "z": 53}, "marker": "end/keeper"},
+    {"position": {"x": 29, "y": 21, "z": 43}, "marker": "end/keeper"},
+    {"position": {"x": 30, "y": 30, "z": 46}, "marker": "end/keeper"},
+    {"position": {"x": 32, "y": 30, "z": 48}, "marker": "end/keeper"},
+    {"position": {"x": 11, "y": 18, "z": 50}, "marker": "end/keeper"},
+    {"position": {"x": 11, "y": 18, "z": 40}, "marker": "end/keeper"},
+    {"position": {"x": 62, "y": 32, "z": 50}, "marker": "end/keeper"},
+    {"position": {"x": 58, "y": 32, "z": 56}, "marker": "end/keeper"},
+    {"position": {"x": 26, "y": 35, "z": 69}, "marker": "end/keeper"},
+    {"position": {"x": 30, "y": 35, "z": 67}, "marker": "end/keeper"},
+    {"position": {"x": 11, "y": 39, "z": 49}, "marker": "end/keeper"},
+    {"position": {"x": 11, "y": 39, "z": 55}, "marker": "end/keeper"},
+    {"position": {"x": 43, "y": 4, "z": 46}, "marker": "end/keeper"},
+    {"position": {"x": 28, "y": 4, "z": 36}, "marker": "end/keeper"},
+    {"position": {"x": 22, "y": 4, "z": 39}, "marker": "end/keeper"},
+    {"position": {"x": 10, "y": 5, "z": 22}, "marker": "end/keeper"},
+    {"position": {"x": 52, "y": 5, "z": 66}, "marker": "end/keeper"},
+    {"position": {"x": 10, "y": 4, "z": 67}, "marker": "end/keeper"},
+    {"position": {"x": 49, "y": 32, "z": 60}, "marker": "end/keeper"},
+    {"position": {"x": 17, "y": 36, "z": 62}, "marker": "end/keeper"},
+    {"position": {"x": 16, "y": 41, "z": 30}, "marker": "end/keeper"},
+    {"position": {"x": 50, "y": 30, "z": 50}, "marker": "end/keeper"}
+  ]
+}

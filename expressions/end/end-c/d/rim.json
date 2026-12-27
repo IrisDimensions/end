@@ -1,0 +1,29 @@
+{
+ "expression": "(min(side,(min(r-138-n*1.0,out-r)-max(8-abs((r-138-n*1.0)-(out-r)),0)^2/32))-max(8-abs((side)-((min(r-138-n*1.0,out-r)-max(8-abs((r-138-n*1.0)-(out-r)),0)^2/32))),0)^2/32)",
+ "variables": [
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/end-c/d/n"
+   }
+  },
+  {
+   "name": "out",
+   "styleValue": {
+    "expression": "end/end-c/d/out"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  },
+  {
+   "name": "side",
+   "styleValue": {
+    "expression": "end/end-c/d/side"
+   }
+  }
+ ]
+}

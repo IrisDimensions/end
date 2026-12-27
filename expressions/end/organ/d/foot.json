@@ -1,0 +1,29 @@
+{
+ "expression": "if(hs<.42,99,max(cR-7.6,h-low-22))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/organ/d/cr-"
+   }
+  },
+  {
+   "name": "hs",
+   "styleValue": {
+    "expression": "end/organ/d/hs"
+   }
+  },
+  {
+   "name": "low",
+   "styleValue": {
+    "expression": "end/organ/d/low"
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "expression": "lift+2.5*floor(mid*3)",
+ "variables": [
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/end-c/d/lift"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-c/d/mid"
+   }
+  }
+ ]
+}

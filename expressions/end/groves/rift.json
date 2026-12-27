@@ -1,0 +1,12 @@
+{
+ "expression": "if(y*4>152,1,1-.5*sqrt(min(1,max(0,(128-d(x,y,z)-y*4)/128))))",
+ "functions": [
+  {
+   "name": "d",
+   "args": 3,
+   "styleValue": {
+    "expression": "end/groves/q/d-"
+   }
+  }
+ ]
+}

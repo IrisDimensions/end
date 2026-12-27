@@ -1,0 +1,17 @@
+{
+ "expression": "if((gone>.10)&&(luck*97%1<.3),0,1)",
+ "variables": [
+  {
+   "name": "gone",
+   "styleValue": {
+    "expression": "end/unmaking/d/gone"
+   }
+  },
+  {
+   "name": "luck",
+   "styleValue": {
+    "expression": "end/unmaking/d/luck"
+   }
+  }
+ ]
+}

@@ -1,114 +1,90 @@
-# Overworld V2.5  (1.13+)
-The standard overworld for [Iris the Dimension Engine](https://www.spigotmc.org/resources/iris-world-gen-the-dimension-engine.84586/). New and Improved!
+# The End of Time
 
+The End of Time is an [Iris](https://github.com/VolmitSoftware/Iris) pack that generates a new End: a new main island for the dragon fight, and ten biomes and a shore on the islands beyond it. Made by [Brian](https://github.com/NextdoorPsycho).
 
-Contributors & creators:
-- [Astrash](https://github.com/Astrashh) (A lot of biomes, objects, generator configurations, caves, jigsaw structures For v2. His pack here: [Continents](https://github.com/Astrashh/Continents))
-- [ArMiN231](https://github.com/ArMiN231)
-- [Brian](https://github.com/NextdoorPsycho) (Created the origin (overworld v1) content in the pack. Most of the objects and biomes are of his making, and free to use for anyone who owns [Iris](https://www.spigotmc.org/resources/iris-world-gen-the-dimension-engine.84586/))
-- [Coco](https://github.com/CocoTheOwner/) (Did much of the bugfixing, configuration tweaks, merges, early v2 development)
-- [Cyberpwn](https://github.com/cyberpwnn) (Much of the early Bases and development of the iris plugin)
-- [Espen](https://github.com/espen96) (Cave, Ore, and Other improvements)
-- [K530](https://github.com/K530-hub) (Biome reworks, and mountain generation)
-- [RaydenKonig](https://github.com/RaydenKonig) (Innovative ideas and configurations)
-- [Strangeone101](https://github.com/StrangeOne101) (Biome, Generator, and Cave generation creation and modification)
+It needs Iris 5.0.0 or newer.
 
-Great thanks to these people for contributing to the pack.
-If you want to contribute as well, feel free to make a fork and pull requests.
-Please contact us on Discord if you have some changes up for review!
+## The main island
 
+There are three main islands. The world's seed decides which one a world gets.
 
-# Overworld V2  1.19+
-Roadmap
-- [ ] More carving
-- [ ] Entities, Loot, Performance improvements
+- Galaxy: long arms wind out from the middle.
+- Maelstrom: rings of obsidian and purpur run around the middle.
+- The Last Hour: a cracked clock face.
 
-# EXTRA BIOMES: 
-(These biomes are from a predefined set of biomes from Terralith and ill be giving my own artistic spin on the biomes as well as enhancing them)
-## Meaning: [ ] - not done : [-] Working on : [X] DONE (for the most part) : [0] Won't Do yet or at all
-- [0] Alpha islands
-- [0] Alpha islands (winter)
-- [-] Alpine grove 
-- [X] Alpine highlands https://i.imgur.com/MC114Zr.jpeg 
-- [ ] Amethyst canyon
-- [ ] Amethyst rainforest
-- [ ] Ancient sands
-- [ ] Arid highlands
-- [ ] Ashen savanna
-- [ ] Basalt cliffs
-- [ ] Birch Taiga
-- [ ] Blooming plateau
-- [ ] Blooming valley
-- [ ] Brushland
-- [ ] Bryce canyon
-- [ ] Caldera
-- [ ] Cloud Forest
-- [ ] Cold shrubland
-- [ ] Desert canyon
-- [ ] Desert oasis
-- [ ] Desert spires
-- [ ] Emerald peaks
-- [ ] Forested highlands
-- [ ] Fractured savanna
-- [ ] Frozen cliffs
-- [ ] Glacial chasm
-- [ ] Granite cliffs
-- [ ] Gravel beach
-- [ ] Gravel desert
-- [ ] Haze mountain
-- [ ] Highland
-- [ ] Hot shrubland
-- [ ] Ice marsh
-- [ ] Jungle mountains
-- [ ] Lavender forest
-- [ ] Lavender valley
-- [ ] Lush desert
-- [ ] Lush valley
-- [ ] Mirage isles
-- [ ] Moonlight grove
-- [ ] Moonlight valley
-- [ ] Orchid swamp
-- [ ] Painted Mountains
-- [ ] Red oasis
-- [ ] Rocky jungle
-- [ ] Rocky mountains
-- [ ] Rocky shrubland
-- [ ] Sakura grove
-- [ ] Sakura valley
-- [ ] Sandstone valley
-- [ ] Savanna badlands
-- [ ] Savanna slopes
-- [ ] Scarlet mountains
-- [ ] Shield clearing
-- [ ] Shield
-- [ ] Shrubland
-- [ ] Siberian grove
-- [ ] Siberian Taiga
-- [ ] Skylands
-- [ ] Skylands (autumn)
-- [ ] Skylands (spring)
-- [ ] Skylands (summer)
-- [ ] Skylands (winter)
-- [ ] Snowy badlands
-- [ ] Snowy maple forest
-- [ ] Snowy shield
-- [ ] Steppe
-- [ ] Stony spires
-- [ ] Temperate highlands
-- [ ] Tropical Jungle
-- [ ] Valley clearing
-- [ ] Volcanic crater
-- [ ] Volcanic peaks
-- [ ] Warm river
-- [ ] Warped mesa
-- [ ] White cliffs
-- [ ] White mesa
-- [ ] Windswept spires
-- [ ] Wintry forest
-- [ ] Wintry lowlands
-- [ ] Yellowstone
-- [ ] Yosemite cliffs
-- [ ] Yosemite lowlands
+Six obsidian fangs lean in over the exit portal, and each holds an end crystal that heals the dragon. Beside the island float three obsidian towers: a hand, a ribcage and a broken tower. The first time the dragon dies, an end gateway opens in each tower. The seed also picks one of three arrangements for the fangs and towers.
 
+The dragon fight and the exit portal work as they do in Minecraft.
 
+## The outer islands
 
+| Biome | What it looks like |
+|---|---|
+| Starfall Shore | Bare end stone with craters and dark shards |
+| Helix Reach | Tall spires twisted around each other |
+| Violet Groves | Chorus trees and large coiled plants |
+| Shattered Hours | A broken clock with its pieces floating around it |
+| White Sails | Thin striped fins of pale stone on dark ground |
+| Amethyst Rift | Cracked ground full of amethyst |
+| Stillfall | Terraces with purple falls that hang still over the edge |
+| The Dimming | Black curved thorns under a dark teal sky |
+| The Orrery | Toothed rings floating around a dark centre |
+| The Organ | A field of stone pipes of different heights |
+| The Unmaking | An island coming apart into floating cubes |
+
+## End cities
+
+The pack has its own End cities, and Minecraft's do not generate. Each one is a building that has come apart: a cube burst open around a glowing core, a tower cut into floating storeys, a black block with a lit crack, a folded band of rooms, or a tower beside its fading copies. They hold shulkers, shulker boxes, ender chests, End city loot and one elytra. Some folded bands end in an End ship.
+
+Smaller places with a chest and a shulker box lie between them.
+
+## Dungeons
+
+A dungeon is a square hole cut right through an island. The land that was in it hangs inside in pieces, with rooms in them. Stairs lead down to a treasure room at the bottom, and the beam of its beacon shows from far away.
+
+## Landmarks
+
+Fifteen kinds of landmark stand on the islands or float between them, most of them 120 to 200 blocks high: a black slab with a missing cube, two mountains tip to tip, a doorway for a giant, an island on a chain. Each hides at least one chest.
+
+## Install
+
+1. Run `/iris download pack=end`.
+2. Restart the server.
+
+To install it by hand, download `end.zip` from the [latest release](https://github.com/IrisDimensions/end/releases/latest) and unpack it into the folder for your platform. `dimensions/end.json` has to be directly inside the `end` folder.
+
+| Platform | Folder |
+|---|---|
+| Paper, Purpur, Folia, Spigot | `plugins/Iris/packs/end/` |
+| Fabric, Forge, NeoForge | `config/irisworldgen/packs/end/` |
+
+## Replace the End
+
+This gives the server's own End new terrain, so End portals lead to this pack. It works on Paper, Purpur, Folia and dedicated Fabric, Forge and NeoForge servers. Plain Spigot cannot replace the End.
+
+Back up the server first. Everything built in the old End is gone from the new one, and the dragon fight starts again. On Paper, Purpur and Folia, `settings.allow-end` in `bukkit.yml` must be `true`.
+
+```text
+/iris replace minecraft:the_end type=end seed=555
+```
+
+Restart the server to apply it. Choose your own seed, or leave out `seed=` to keep the one the End has now.
+
+## Use it for a separate world
+
+This keeps the End you have and adds a world beside it. End portals do not lead there.
+
+| Platform | Create it | Go there |
+|---|---|---|
+| Paper, Purpur, Folia, Spigot | `/iris create name=my_end type=end seed=555` | `/iris tp my_end` |
+| Fabric, Forge, NeoForge | `/iris create my_end end 555` | `/iris tp irisworldgen:my_end` |
+
+More about both ways is in the Iris docs under [worlds](https://github.com/VolmitSoftware/docs/blob/master/iris/06-worlds-lifecycle.md) and [packs](https://github.com/VolmitSoftware/docs/blob/master/iris/25-pack-management.md).
+
+## Releases
+
+`/iris download pack=end` installs the newest stable release. To update the installed pack, run `/iris download pack=end overwrite=true` and restart. Worlds you already have keep their version of the pack until you [update them](https://github.com/VolmitSoftware/docs/blob/master/iris/25-pack-management.md#stage-a-production-world-update).
+
+Every push to `main` replaces the `beta` prerelease. If the message of the newest commit contains `V+`, that commit becomes a stable release instead. The release takes its number from `version` in `dimensions/end.json`, so raise that number first: a number that is already released cannot be used again.
+
+The `Publish V+ Pack Release` workflow can also be started by hand. It is a dry run unless you turn `dry_run` off.

@@ -1,0 +1,40 @@
+{
+ "expression": "if((h>flat-2)&&(r<125)&&(r>22)&&(abs(abs(arm+1.5*(nnn((x)/14+349.20,(h)*0.07143+114.00,(z)/14+182.60)*2-1))-2.6-r*.030)<.55),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "arm",
+   "styleValue": {
+    "expression": "end/end-a/d/arm"
+   }
+  },
+  {
+   "name": "flat",
+   "styleValue": {
+    "expression": "end/end-a/d/flat"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-a/d/r"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

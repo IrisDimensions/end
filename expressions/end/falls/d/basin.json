@@ -1,0 +1,14 @@
+{
+ "expression": "min(1,max(0,(((mmm((x)/74+228.03,(z)/74+118.69)*2-1))-(-0.16))/((0.02)-(-0.16))))",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

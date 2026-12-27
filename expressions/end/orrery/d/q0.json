@@ -1,0 +1,23 @@
+{
+ "expression": "y0*0.81388-(cx*0.54030+cz*0.84147)*0.58104",
+ "variables": [
+  {
+   "name": "cx",
+   "styleValue": {
+    "expression": "end/orrery/d/cx"
+   }
+  },
+  {
+   "name": "cz",
+   "styleValue": {
+    "expression": "end/orrery/d/cz"
+   }
+  },
+  {
+   "name": "y0",
+   "styleValue": {
+    "expression": "end/orrery/d/y0"
+   }
+  }
+ ]
+}

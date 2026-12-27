@@ -1,0 +1,29 @@
+{
+ "expression": "(x-wA)*cos((((sin((wI)*12.9898+(wJ)*78.233+264.033)*43758.5453+100000)%1)*6.28318530718))+(z-wB)*sin((((sin((wI)*12.9898+(wJ)*78.233+264.033)*43758.5453+100000)%1)*6.28318530718))",
+ "variables": [
+  {
+   "name": "wA",
+   "styleValue": {
+    "expression": "end/orrery/q/wa-"
+   }
+  },
+  {
+   "name": "wB",
+   "styleValue": {
+    "expression": "end/orrery/q/wb-"
+   }
+  },
+  {
+   "name": "wI",
+   "styleValue": {
+    "expression": "end/orrery/q/wi-"
+   }
+  },
+  {
+   "name": "wJ",
+   "styleValue": {
+    "expression": "end/orrery/q/wj-"
+   }
+  }
+ ]
+}

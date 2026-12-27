@@ -1,0 +1,23 @@
+{
+ "expression": "(((3*(t-1.75*ln(max(r,20)/96))/6.28318530718+100.583+(big-.5)*.14)%1)-.5)*6.28318530718*r/3*.496",
+ "variables": [
+  {
+   "name": "big",
+   "styleValue": {
+    "expression": "end/end-a/q/big"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-a/q/r"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/end-a/q/t"
+   }
+  }
+ ]
+}

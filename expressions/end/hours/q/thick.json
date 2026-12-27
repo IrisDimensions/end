@@ -1,0 +1,34 @@
+{
+ "expression": "9+7*((sin((sI)*12.9898+(sJ)*78.233+264.033)*43758.5453+100000)%1)+46*max(0,1-far*2.0)*(1+.5*(mmm((x)/40+72.24,(z)/40+36.52)*2-1))",
+ "variables": [
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/q/far"
+   }
+  },
+  {
+   "name": "sI",
+   "styleValue": {
+    "expression": "end/hours/q/si-"
+   }
+  },
+  {
+   "name": "sJ",
+   "styleValue": {
+    "expression": "end/hours/q/sj-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

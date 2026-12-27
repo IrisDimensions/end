@@ -1,0 +1,22 @@
+{
+ "expression": "if((nnn((x)/20+89.55,(h)*0.01250+28.50,(z)/20+45.65)*2-1)>-.05,0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

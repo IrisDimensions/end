@@ -1,0 +1,23 @@
+{
+ "expression": "204+66-(min(cwE-26,sqrt(((x-(cX*0.87758-cZ*0.47943)))^2+((z-(cX*0.47943+cZ*0.87758)))^2)-1220))",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/helix/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/helix/d/cz-"
+   }
+  },
+  {
+   "name": "cwE",
+   "styleValue": {
+    "expression": "end/helix/d/cwe-"
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "expression": "sqrt(ax*ax+az*az)",
+ "variables": [
+  {
+   "name": "ax",
+   "styleValue": {
+    "expression": "end/helix/q/ax"
+   }
+  },
+  {
+   "name": "az",
+   "styleValue": {
+    "expression": "end/helix/q/az"
+   }
+  }
+ ]
+}

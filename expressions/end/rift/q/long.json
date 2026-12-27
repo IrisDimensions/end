@@ -1,0 +1,17 @@
+{
+ "expression": "34+36*((sin((cI)*12.9898+(cJ)*78.233+264.033)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/rift/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/rift/q/cj-"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Maelstrom",
+ "landBiomes": [
+  "end/end-b"
+ ],
+ "seaBiomes": [
+  "end/end-b"
+ ],
+ "shoreBiomes": [
+  "end/end-b"
+ ]
+}

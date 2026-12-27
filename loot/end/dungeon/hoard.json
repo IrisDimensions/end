@@ -1,0 +1,193 @@
+{
+  "name": "Sunken Hoard",
+  "rarity": 1,
+  "minPicked": 6,
+  "maxPicked": 9,
+  "maxTries": 60,
+  "loot": [
+    {
+      "type": "diamond",
+      "minAmount": 3,
+      "maxAmount": 8,
+      "rarity": 1
+    },
+    {
+      "type": "ender_pearl",
+      "minAmount": 4,
+      "maxAmount": 10,
+      "rarity": 1
+    },
+    {
+      "type": "crying_obsidian",
+      "minAmount": 3,
+      "maxAmount": 8,
+      "rarity": 2
+    },
+    {
+      "type": "dragon_breath",
+      "minAmount": 1,
+      "maxAmount": 4,
+      "rarity": 2
+    },
+    {
+      "type": "golden_apple",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "rarity": 2
+    },
+    {
+      "type": "shulker_shell",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "rarity": 2
+    },
+    {
+      "type": "experience_bottle",
+      "minAmount": 6,
+      "maxAmount": 16,
+      "rarity": 2
+    },
+    {
+      "type": "netherite_scrap",
+      "minAmount": 1,
+      "maxAmount": 2,
+      "rarity": 3
+    },
+    {
+      "type": "enchanted_golden_apple",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 8
+    },
+    {
+      "type": "diamond_pickaxe",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 3,
+      "minDurability": 0.6,
+      "maxDurability": 1,
+      "enchantments": [
+        {
+          "enchantment": "efficiency",
+          "minLevel": 4,
+          "maxLevel": 5,
+          "chance": 1
+        },
+        {
+          "enchantment": "fortune",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 0.5
+        },
+        {
+          "enchantment": "unbreaking",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 1
+        },
+        {
+          "enchantment": "mending",
+          "minLevel": 1,
+          "maxLevel": 1,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "type": "diamond_sword",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 3,
+      "minDurability": 0.6,
+      "maxDurability": 1,
+      "enchantments": [
+        {
+          "enchantment": "sharpness",
+          "minLevel": 4,
+          "maxLevel": 5,
+          "chance": 1
+        },
+        {
+          "enchantment": "looting",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 0.5
+        },
+        {
+          "enchantment": "unbreaking",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 1
+        },
+        {
+          "enchantment": "mending",
+          "minLevel": 1,
+          "maxLevel": 1,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "type": "diamond_boots",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 3,
+      "minDurability": 0.6,
+      "maxDurability": 1,
+      "enchantments": [
+        {
+          "enchantment": "feather_falling",
+          "minLevel": 4,
+          "maxLevel": 4,
+          "chance": 1
+        },
+        {
+          "enchantment": "protection",
+          "minLevel": 3,
+          "maxLevel": 4,
+          "chance": 1
+        },
+        {
+          "enchantment": "unbreaking",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 1
+        },
+        {
+          "enchantment": "mending",
+          "minLevel": 1,
+          "maxLevel": 1,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "type": "diamond_chestplate",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 4,
+      "minDurability": 0.6,
+      "maxDurability": 1,
+      "enchantments": [
+        {
+          "enchantment": "protection",
+          "minLevel": 4,
+          "maxLevel": 4,
+          "chance": 1
+        },
+        {
+          "enchantment": "unbreaking",
+          "minLevel": 2,
+          "maxLevel": 3,
+          "chance": 1
+        },
+        {
+          "enchantment": "mending",
+          "minLevel": 1,
+          "maxLevel": 1,
+          "chance": 0.35
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "expression": "abs((mmm(((x-(cX*.76484-cZ*.64422)))/230+72.24,((z-(cX*.64422+cZ*.76484)))/230+36.52)*2-1))*150",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/rift/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/rift/d/cz-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

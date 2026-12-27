@@ -1,0 +1,23 @@
+{
+ "expression": "abs(f-.99+floor(1.49-f))*.23*r-min(1,max(0,((r)-(140))/((224)-(140))))*10+4*(mid-.5)",
+ "variables": [
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/end-b/d/f"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-b/d/mid"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-b/d/r"
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "expression": "((f>.16)&&(f<.50)&&(basin>.8)&&(m>3))||(spill>.35)",
+ "variables": [
+  {
+   "name": "basin",
+   "styleValue": {
+    "expression": "end/falls/d/basin"
+   }
+  },
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/falls/d/f"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/falls/d/m"
+   }
+  },
+  {
+   "name": "spill",
+   "styleValue": {
+    "expression": "end/falls/d/spill"
+   }
+  }
+ ]
+}

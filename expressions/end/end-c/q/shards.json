@@ -1,0 +1,65 @@
+{
+ "expression": "max(max(max(max(max(max(max(max(max(max(max(min(92+2.6*mid-h,(41+14*(big-.5))*(1-su0^.82)-sd0+min(1,max(0,((92-h)-(4))/((22)-(4))))*(1-su0)*5*sin(atan2(z-(0),x-(-328))*5+h*.09)+7*(fine-.5)),min(89+1.5*mid-h,8+5*(mid-.5)-sqrt((x-(-270))*(x-(-270))+(z-(8))*(z-(8)))-max(0,89-h)*.45)),min(85+1.5*mid-h,7+5*(mid-.5)-sqrt((x-(-254))*(x-(-254))+(z-(-5))*(z-(-5)))-max(0,85-h)*.45)),min(76+1.5*mid-h,10+5*(mid-.5)-sqrt((x-(-358))*(x-(-358))+(z-(52))*(z-(52)))-max(0,76-h)*.45)),min(84+2.6*mid-h,(41+14*(big-.5))*(1-su1^.82)-sd1+min(1,max(0,((84-h)-(4))/((22)-(4))))*(1-su1)*5*sin(atan2(z-(291),x-(-175))*5+h*.09)+7*(fine-.5))),min(81+1.5*mid-h,8+5*(mid-.5)-sqrt((x-(-152))*(x-(-152))+(z-(237))*(z-(237)))-max(0,81-h)*.45)),min(77+1.5*mid-h,7+5*(mid-.5)-sqrt((x-(-133))*(x-(-133))+(z-(230))*(z-(230)))-max(0,77-h)*.45)),min(68+1.5*mid-h,10+5*(mid-.5)-sqrt((x-(-235))*(x-(-235))+(z-(290))*(z-(290)))-max(0,68-h)*.45)),min(100+2.6*mid-h,(41+14*(big-.5))*(1-su2^.82)-sd2+min(1,max(0,((100-h)-(4))/((22)-(4))))*(1-su2)*5*sin(atan2(z-(-274),x-(-165))*5+h*.09)+7*(fine-.5))),min(97+1.5*mid-h,8+5*(mid-.5)-sqrt((x-(-142))*(x-(-142))+(z-(-220))*(z-(-220)))-max(0,97-h)*.45)),min(93+1.5*mid-h,7+5*(mid-.5)-sqrt((x-(-123))*(x-(-123))+(z-(-213))*(z-(-213)))-max(0,93-h)*.45)),min(84+1.5*mid-h,10+5*(mid-.5)-sqrt((x-(-225))*(x-(-225))+(z-(-273))*(z-(-273)))-max(0,84-h)*.45))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "big",
+   "styleValue": {
+    "expression": "end/end-c/q/big"
+   }
+  },
+  {
+   "name": "fine",
+   "styleValue": {
+    "expression": "end/end-c/q/fine"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-c/q/mid"
+   }
+  },
+  {
+   "name": "sd0",
+   "styleValue": {
+    "expression": "end/end-c/q/sd0"
+   }
+  },
+  {
+   "name": "sd1",
+   "styleValue": {
+    "expression": "end/end-c/q/sd1"
+   }
+  },
+  {
+   "name": "sd2",
+   "styleValue": {
+    "expression": "end/end-c/q/sd2"
+   }
+  },
+  {
+   "name": "su0",
+   "styleValue": {
+    "expression": "end/end-c/q/su0"
+   }
+  },
+  {
+   "name": "su1",
+   "styleValue": {
+    "expression": "end/end-c/q/su1"
+   }
+  },
+  {
+   "name": "su2",
+   "styleValue": {
+    "expression": "end/end-c/q/su2"
+   }
+  }
+ ]
+}

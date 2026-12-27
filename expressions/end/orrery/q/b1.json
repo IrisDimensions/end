@@ -1,0 +1,23 @@
+{
+ "expression": "sqrt(max(0,cr*cr+y0*y0-q1*q1))-104",
+ "variables": [
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/orrery/q/cr"
+   }
+  },
+  {
+   "name": "q1",
+   "styleValue": {
+    "expression": "end/orrery/q/q1"
+   }
+  },
+  {
+   "name": "y0",
+   "styleValue": {
+    "expression": "end/orrery/q/y0"
+   }
+  }
+ ]
+}

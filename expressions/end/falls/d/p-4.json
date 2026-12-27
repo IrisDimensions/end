@@ -1,0 +1,40 @@
+{
+ "expression": "if((h>top-4)&&(f<.14+.05*(mmm((x)/12+245.34,(z)/12+127.82)*2-1))&&(basin>.3),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "basin",
+   "styleValue": {
+    "expression": "end/falls/d/basin"
+   }
+  },
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/falls/d/f"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/falls/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Founder's Wings",
+  "rarity": 1,
+  "minPicked": 1,
+  "maxPicked": 3,
+  "maxTries": 12,
+  "loot": [
+    {
+      "type": "elytra",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "rarity": 1,
+      "minDurability": 0.3,
+      "maxDurability": 0.7
+    },
+    {
+      "type": "phantom_membrane",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "rarity": 2
+    },
+    {
+      "type": "firework_rocket",
+      "minAmount": 3,
+      "maxAmount": 9,
+      "rarity": 2
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "atan2(cz*-0.66628-cx*0.74571,(cx*-0.66628+cz*0.74571)*0.92106+y0*-0.38942)",
+ "variables": [
+  {
+   "name": "cx",
+   "styleValue": {
+    "expression": "end/orrery/d/cx"
+   }
+  },
+  {
+   "name": "cz",
+   "styleValue": {
+    "expression": "end/orrery/d/cz"
+   }
+  },
+  {
+   "name": "y0",
+   "styleValue": {
+    "expression": "end/orrery/d/y0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "expression": "((((floor((x)/12)+.5)*12)-wA)*.72+(((floor((z)/12)+.5)*12)-wB)*.42)/150+.55*(mmm((((floor((x)/12)+.5)*12))/90+124.17,(((floor((z)/12)+.5)*12))/90+63.91)*2-1)-.22+min(1,max(0,((((floor((h)/12)+.5)*12))-(60))/((200)-(60))))*.5",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "wA",
+   "styleValue": {
+    "expression": "end/unmaking/q/wa-"
+   }
+  },
+  {
+   "name": "wB",
+   "styleValue": {
+    "expression": "end/unmaking/q/wb-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

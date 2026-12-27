@@ -1,0 +1,34 @@
+{
+ "expression": "h-(58+7*(mmm((x)/170+106.86,(z)/170+54.78)*2-1)-.46*cr+sq*.55)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/shore/d/cr"
+   }
+  },
+  {
+   "name": "sq",
+   "styleValue": {
+    "expression": "end/shore/d/sq"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

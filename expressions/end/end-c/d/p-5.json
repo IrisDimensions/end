@@ -1,0 +1,23 @@
+{
+ "expression": "if((h>flat-2)&&(r<117)&&(r>101),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "flat",
+   "styleValue": {
+    "expression": "end/end-c/d/flat"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  }
+ ]
+}

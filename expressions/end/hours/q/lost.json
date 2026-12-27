@@ -1,0 +1,29 @@
+{
+ "expression": "(((sin((sI)*12.9898+(sJ)*78.233+339.471)*43758.5453+100000)%1)<max(0,far-.25)*.75)||(away<34)",
+ "variables": [
+  {
+   "name": "away",
+   "styleValue": {
+    "expression": "end/hours/q/away"
+   }
+  },
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/q/far"
+   }
+  },
+  {
+   "name": "sI",
+   "styleValue": {
+    "expression": "end/hours/q/si-"
+   }
+  },
+  {
+   "name": "sJ",
+   "styleValue": {
+    "expression": "end/hours/q/sj-"
+   }
+  }
+ ]
+}

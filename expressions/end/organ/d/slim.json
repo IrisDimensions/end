@@ -1,0 +1,11 @@
+{
+ "expression": "if(hs<.30,3.2,if(hs<.55,1.4,.2))",
+ "variables": [
+  {
+   "name": "hs",
+   "styleValue": {
+    "expression": "end/organ/d/hs"
+   }
+  }
+ ]
+}

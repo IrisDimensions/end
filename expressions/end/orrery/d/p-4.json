@@ -1,0 +1,11 @@
+{
+ "expression": "if((core>-2),0,1)",
+ "variables": [
+  {
+   "name": "core",
+   "styleValue": {
+    "expression": "end/orrery/d/core"
+   }
+  }
+ ]
+}

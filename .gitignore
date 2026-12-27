@@ -1,0 +1,10 @@
+.DS_Store
+*.code-workspace
+
+.iris/
+.idea/
+.cache/
+.codegraph/
+_docs/
+logs/
+

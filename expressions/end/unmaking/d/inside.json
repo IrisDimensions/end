@@ -1,0 +1,23 @@
+{
+ "expression": "min(min(tq-((floor((h)/12)+.5)*12)+5,mq),((floor((h)/12)+.5)*12)-tq+8+max(0,mq)^.8*1.7)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "mq",
+   "styleValue": {
+    "expression": "end/unmaking/d/mq"
+   }
+  },
+  {
+   "name": "tq",
+   "styleValue": {
+    "expression": "end/unmaking/d/tq"
+   }
+  }
+ ]
+}

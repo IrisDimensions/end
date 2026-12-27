@@ -1,0 +1,23 @@
+{
+ "expression": "15+fang*.8+((sin(n*3.1+1)*4375.85+10000)%1)*17+(1-abs(r-178)/92)*22",
+ "variables": [
+  {
+   "name": "fang",
+   "styleValue": {
+    "expression": "end/end-c/d/fang"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/end-c/d/n"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  }
+ ]
+}

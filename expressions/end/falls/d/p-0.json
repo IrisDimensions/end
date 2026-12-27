@@ -1,0 +1,40 @@
+{
+ "expression": "if((m<3)&&(pour>.1)&&(sheet>-1.5)&&((nnn((x)/9+210.72,(h)*0.00333+68.40,(z)/9+109.56)*2-1)>.02),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/falls/d/m"
+   }
+  },
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/d/pour"
+   }
+  },
+  {
+   "name": "sheet",
+   "styleValue": {
+    "expression": "end/falls/d/sheet"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

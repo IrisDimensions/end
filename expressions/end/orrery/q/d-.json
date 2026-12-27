@@ -1,0 +1,35 @@
+{
+ "expression": "max(-24,min(24,max(core,max(max(g0,g1),max(g2,g3)))))",
+ "variables": [
+  {
+   "name": "core",
+   "styleValue": {
+    "expression": "end/orrery/q/core"
+   }
+  },
+  {
+   "name": "g0",
+   "styleValue": {
+    "expression": "end/orrery/q/g0"
+   }
+  },
+  {
+   "name": "g1",
+   "styleValue": {
+    "expression": "end/orrery/q/g1"
+   }
+  },
+  {
+   "name": "g2",
+   "styleValue": {
+    "expression": "end/orrery/q/g2"
+   }
+  },
+  {
+   "name": "g3",
+   "styleValue": {
+    "expression": "end/orrery/q/g3"
+   }
+  }
+ ]
+}

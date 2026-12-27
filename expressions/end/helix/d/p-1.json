@@ -1,0 +1,40 @@
+{
+ "expression": "if((strand>-2)&&((up<-26+14*(nnn((x)/16+158.79,(h)*0.06250+51.30,(z)/16+82.17)*2-1))||(up>end*.80+10*(nnn((x)/9+158.79,(h)*0.11111+51.30,(z)/9+82.17)*2-1))),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "end",
+   "styleValue": {
+    "expression": "end/helix/d/end"
+   }
+  },
+  {
+   "name": "strand",
+   "styleValue": {
+    "expression": "end/helix/d/strand"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/d/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "24+floor(max(0,mass)^.6*7+swell^3.2*62+hs*.9)*5",
+ "variables": [
+  {
+   "name": "hs",
+   "styleValue": {
+    "expression": "end/organ/d/hs"
+   }
+  },
+  {
+   "name": "mass",
+   "styleValue": {
+    "expression": "end/organ/d/mass"
+   }
+  },
+  {
+   "name": "swell",
+   "styleValue": {
+    "expression": "end/organ/d/swell"
+   }
+  }
+ ]
+}

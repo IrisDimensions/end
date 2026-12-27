@@ -1,0 +1,17 @@
+{
+ "expression": "(h-46)/tall",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "tall",
+   "styleValue": {
+    "expression": "end/dimming/q/tall"
+   }
+  }
+ ]
+}

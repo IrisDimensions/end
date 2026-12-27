@@ -1,0 +1,17 @@
+{
+ "expression": "((sin((cI)*12.9898+(cJ)*78.233+75.438)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/organ/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/organ/q/cj-"
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "expression": "(up/60)^2*(13*(((sin((gi)*12.9898+(gj)*78.233+188.595)*43758.5453+100000)%1)-.3))+3*(nnn((x)/48+72.24,(h)*0.02083+22.80,(z)/48+36.52)*2-1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/q/gi"
+   }
+  },
+  {
+   "name": "gj",
+   "styleValue": {
+    "expression": "end/sails/q/gj"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/q/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

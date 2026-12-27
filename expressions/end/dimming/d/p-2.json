@@ -1,0 +1,52 @@
+{
+ "expression": "if((claw<-1)&&(cR2<pit+30+34*(mmm((x)/34+176.10,(z)/34+91.30)*2-1))&&(h>top-3.2)&&(cF<170),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/dimming/d/cf-"
+   }
+  },
+  {
+   "name": "cR2",
+   "styleValue": {
+    "expression": "end/dimming/d/cr-2"
+   }
+  },
+  {
+   "name": "claw",
+   "styleValue": {
+    "expression": "end/dimming/d/claw"
+   }
+  },
+  {
+   "name": "pit",
+   "styleValue": {
+    "expression": "end/dimming/d/pit"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/dimming/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "expression": "sqrt((lx-30)^2+(lz+20)^2)",
+ "variables": [
+  {
+   "name": "lx",
+   "styleValue": {
+    "expression": "end/hours/d/lx"
+   }
+  },
+  {
+   "name": "lz",
+   "styleValue": {
+    "expression": "end/hours/d/lz"
+   }
+  }
+ ]
+}

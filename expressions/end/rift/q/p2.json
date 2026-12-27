@@ -1,0 +1,35 @@
+{
+ "expression": "cy*cos((.35+.85*((sin((cI)*12.9898+(cJ)*78.233+188.595)*43758.5453+100000)%1)))-(cX*cos((((sin((cI)*12.9898+(cJ)*78.233+150.876)*43758.5453+100000)%1)*6.28318530718))+cZ*sin((((sin((cI)*12.9898+(cJ)*78.233+150.876)*43758.5453+100000)%1)*6.28318530718)))*sin((.35+.85*((sin((cI)*12.9898+(cJ)*78.233+188.595)*43758.5453+100000)%1)))",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/rift/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/rift/q/cj-"
+   }
+  },
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/rift/q/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/rift/q/cz-"
+   }
+  },
+  {
+   "name": "cy",
+   "styleValue": {
+    "expression": "end/rift/q/cy"
+   }
+  }
+ ]
+}

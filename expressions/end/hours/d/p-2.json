@@ -1,0 +1,11 @@
+{
+ "expression": "if((p>-1.6)&&(p<1),0,1)",
+ "variables": [
+  {
+   "name": "p",
+   "styleValue": {
+    "expression": "end/hours/d/p"
+   }
+  }
+ ]
+}

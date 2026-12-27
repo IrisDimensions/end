@@ -1,0 +1,35 @@
+{
+ "expression": "(min(min(if(uK=0,9999,ud0),if(uK=1,9999,ud1)),min(if(uK=2,9999,ud2),if(uK=3,9999,ud3)))-min(min(ud0,ud1),min(ud2,ud3)))*.5",
+ "variables": [
+  {
+   "name": "uK",
+   "styleValue": {
+    "expression": "end/unmaking/d/uk-"
+   }
+  },
+  {
+   "name": "ud0",
+   "styleValue": {
+    "expression": "end/unmaking/d/ud0"
+   }
+  },
+  {
+   "name": "ud1",
+   "styleValue": {
+    "expression": "end/unmaking/d/ud1"
+   }
+  },
+  {
+   "name": "ud2",
+   "styleValue": {
+    "expression": "end/unmaking/d/ud2"
+   }
+  },
+  {
+   "name": "ud3",
+   "styleValue": {
+    "expression": "end/unmaking/d/ud3"
+   }
+  }
+ ]
+}

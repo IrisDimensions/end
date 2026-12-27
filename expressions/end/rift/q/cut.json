@@ -1,0 +1,14 @@
+{
+ "expression": "abs((mmm((x)/230+72.24,(z)/230+36.52)*2-1)+.10*(mmm((x)/60+89.55,(z)/60+45.65)*2-1))*150",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

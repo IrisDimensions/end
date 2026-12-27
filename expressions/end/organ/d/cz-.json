@@ -1,0 +1,23 @@
+{
+ "expression": "if(cK,cz0,cz1)*30",
+ "variables": [
+  {
+   "name": "cK",
+   "styleValue": {
+    "expression": "end/organ/d/ck-"
+   }
+  },
+  {
+   "name": "cz0",
+   "styleValue": {
+    "expression": "end/organ/d/cz0"
+   }
+  },
+  {
+   "name": "cz1",
+   "styleValue": {
+    "expression": "end/organ/d/cz1"
+   }
+  }
+ ]
+}

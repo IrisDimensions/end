@@ -1,0 +1,55 @@
+{
+ "expression": "if(cF>215,-30,(((sin((cI)*12.9898+(cJ)*78.233+490.347)*43758.5453+100000)%1)*26+46)-cR+13*(mmm((x)/46+54.93,(z)/46+27.39)*2-1)+6*(nnn((x)/19+72.24,(h)*0.05263+22.80,(z)/19+36.52)*2-1))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/helix/d/cf-"
+   }
+  },
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/d/cj-"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/helix/d/cr-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  },
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

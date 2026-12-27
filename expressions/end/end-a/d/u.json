@@ -1,0 +1,17 @@
+{
+ "expression": "min(1,max(0,62-h)/(102+fang))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "fang",
+   "styleValue": {
+    "expression": "end/end-a/d/fang"
+   }
+  }
+ ]
+}

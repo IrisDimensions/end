@@ -1,0 +1,35 @@
+{
+ "expression": "max(-24,min(24,max(max(min(body,max(46.4+2.2*(mid-.5)-h,sqrt((x-104)*(x-104)+z*z)-(14+max(0,h-47)*.60+8*(mid-.5)+2*cos(7*atan2(z,x-104)+h*.13)))),tongue),shards)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "body",
+   "styleValue": {
+    "expression": "end/end-b/q/body"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-b/q/mid"
+   }
+  },
+  {
+   "name": "shards",
+   "styleValue": {
+    "expression": "end/end-b/q/shards"
+   }
+  },
+  {
+   "name": "tongue",
+   "styleValue": {
+    "expression": "end/end-b/q/tongue"
+   }
+  }
+ ]
+}

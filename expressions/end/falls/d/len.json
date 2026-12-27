@@ -1,0 +1,22 @@
+{
+ "expression": "(46+140*max(0,(mmm((x)/15+106.86,(z)/15+54.78)*2-1)+.45))*pour",
+ "variables": [
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/d/pour"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

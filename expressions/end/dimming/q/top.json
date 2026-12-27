@@ -1,0 +1,28 @@
+{
+ "expression": "62+10*(mmm((x)/130+89.55,(z)/130+45.65)*2-1)+3*(mmm((x)/34+106.86,(z)/34+54.78)*2-1)-16*exp(0-(cR2/(pit*1.5))^2)",
+ "variables": [
+  {
+   "name": "cR2",
+   "styleValue": {
+    "expression": "end/dimming/q/cr-2"
+   }
+  },
+  {
+   "name": "pit",
+   "styleValue": {
+    "expression": "end/dimming/q/pit"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

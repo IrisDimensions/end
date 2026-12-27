@@ -1,0 +1,17 @@
+{
+ "expression": "62.4+2.2*floor(1.4*mid+min(1,max(0,((r)-(102))/((144)-(102))))*1.6)",
+ "variables": [
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-a/d/mid"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-a/d/r"
+   }
+  }
+ ]
+}

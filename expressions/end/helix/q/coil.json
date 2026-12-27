@@ -1,0 +1,40 @@
+{
+ "expression": "(14.5+3.4*sin(up/19+((sin((cI)*12.9898+(cJ)*78.233+377.190)*43758.5453+100000)%1)*6)+1.6*(nnn((x)/30+20.31,(h)*0.03333+5.70,(z)/30+9.13)*2-1))*(1-.70*min(1,max(0,((up)-(34))/((150)-(34)))))*(1-.8*min(1,max(0,((up)-(-20))/((-92)-(-20)))))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/q/cj-"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/q/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

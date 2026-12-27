@@ -1,0 +1,41 @@
+{
+ "expression": "(atan2(cZ,cX)/6.28318530718+1)*n+.16*sin(h/17+cI)+((sin((cI)*12.9898+(cJ)*78.233+188.595)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/dimming/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/dimming/d/cj-"
+   }
+  },
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/dimming/d/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/dimming/d/cz-"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/dimming/d/n"
+   }
+  }
+ ]
+}

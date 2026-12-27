@@ -1,0 +1,34 @@
+{
+ "expression": "if((star>-1.2)&&(cF<200)&&(abs((nnn((x)/8+262.65,(h)*0.12500+85.50,(z)/8+136.95)*2-1))<.13),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/shore/d/cf-"
+   }
+  },
+  {
+   "name": "star",
+   "styleValue": {
+    "expression": "end/shore/d/star"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

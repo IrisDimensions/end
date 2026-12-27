@@ -1,0 +1,24 @@
+{
+  "maxSizeChunks": 7,
+  "family": "end/sky-stair",
+  "loot": [
+    "end/keepsake"
+  ],
+  "layout": {
+    "apart": 180,
+    "assembly": {
+      "count": [
+        1,
+        1
+      ],
+      "levelLand": false,
+      "start": [
+        {
+          "place": [
+            "end/wonder/sky-stair-1"
+          ]
+        }
+      ]
+    }
+  }
+}

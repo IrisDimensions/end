@@ -1,0 +1,17 @@
+{
+ "expression": "if((star>-1.2)&&(cF<200),0,1)",
+ "variables": [
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/shore/d/cf-"
+   }
+  },
+  {
+   "name": "star",
+   "styleValue": {
+    "expression": "end/shore/d/star"
+   }
+  }
+ ]
+}

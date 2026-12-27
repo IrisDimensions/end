@@ -1,0 +1,35 @@
+{
+ "expression": "(min(min(if(sK=0,9999,sd0),if(sK=1,9999,sd1)),min(if(sK=2,9999,sd2),if(sK=3,9999,sd3)))-min(min(sd0,sd1),min(sd2,sd3)))*.5",
+ "variables": [
+  {
+   "name": "sK",
+   "styleValue": {
+    "expression": "end/hours/d/sk-"
+   }
+  },
+  {
+   "name": "sd0",
+   "styleValue": {
+    "expression": "end/hours/d/sd0"
+   }
+  },
+  {
+   "name": "sd1",
+   "styleValue": {
+    "expression": "end/hours/d/sd1"
+   }
+  },
+  {
+   "name": "sd2",
+   "styleValue": {
+    "expression": "end/hours/d/sd2"
+   }
+  },
+  {
+   "name": "sd3",
+   "styleValue": {
+    "expression": "end/hours/d/sd3"
+   }
+  }
+ ]
+}

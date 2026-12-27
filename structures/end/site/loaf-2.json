@@ -1,0 +1,22 @@
+{
+  "family": "end/site/loaf",
+  "maxSizeChunks": 6,
+  "loot": [
+    "end/stores"
+  ],
+  "layout": {
+    "apart": 120,
+    "site": {
+      "ground": "KEEP",
+      "maxSlope": 0.5,
+      "center": [
+        {
+          "place": [
+            "end/site/loaf-2"
+          ],
+          "sink": 1
+        }
+      ]
+    }
+  }
+}

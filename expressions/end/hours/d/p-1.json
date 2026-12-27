@@ -1,0 +1,29 @@
+{
+ "expression": "if((p>-1.6)&&(p<1)&&(((sE<2.6)&&(far>.06))||(abs(dial-139)<1.1)||(abs(dial-86)<1.1)||(abs(dial-187)<1.1)),0,1)",
+ "variables": [
+  {
+   "name": "dial",
+   "styleValue": {
+    "expression": "end/hours/d/dial"
+   }
+  },
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/d/far"
+   }
+  },
+  {
+   "name": "p",
+   "styleValue": {
+    "expression": "end/hours/d/p"
+   }
+  },
+  {
+   "name": "sE",
+   "styleValue": {
+    "expression": "end/hours/d/se-"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "204+16-(min(cwE-26,sqrt(((x-(cX*0.95534-cZ*0.29552)))^2+((z-(cX*0.29552+cZ*0.95534)))^2)-1220))",
+ "variables": [
+  {
+   "name": "cX",
+   "styleValue": {
+    "expression": "end/dimming/q/cx-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/dimming/q/cz-"
+   }
+  },
+  {
+   "name": "cwE",
+   "styleValue": {
+    "expression": "end/dimming/q/cwe-"
+   }
+  }
+ ]
+}

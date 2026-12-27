@@ -1,0 +1,43 @@
+{
+ "expression": "if(((wall<5+3*(nnn((x)/12+210.72,(h)*0.08333+68.40,(z)/12+109.56)*2-1))&&(h<top-3+4*(mmm((x)/14+228.03,(z)/14+118.69)*2-1)))||((h>top-1.6)&&(wall<16)&&((mmm((x)/26+245.34,(z)/26+127.82)*2-1)+.4*(mmm((x)/8+262.65,(z)/8+136.95)*2-1)>.18+wall*.012)),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/rift/d/top"
+   }
+  },
+  {
+   "name": "wall",
+   "styleValue": {
+    "expression": "end/rift/d/wall"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  },
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

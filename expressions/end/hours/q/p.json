@@ -1,0 +1,41 @@
+{
+ "expression": "h-66-lift-tx*sX-tz*sZ",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/hours/q/lift"
+   }
+  },
+  {
+   "name": "sX",
+   "styleValue": {
+    "expression": "end/hours/q/sx-"
+   }
+  },
+  {
+   "name": "sZ",
+   "styleValue": {
+    "expression": "end/hours/q/sz-"
+   }
+  },
+  {
+   "name": "tx",
+   "styleValue": {
+    "expression": "end/hours/q/tx"
+   }
+  },
+  {
+   "name": "tz",
+   "styleValue": {
+    "expression": "end/hours/q/tz"
+   }
+  }
+ ]
+}

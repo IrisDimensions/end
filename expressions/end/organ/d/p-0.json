@@ -1,0 +1,41 @@
+{
+ "expression": "if((cR<10.4)&&((mouth<2.6)||(foot<2.6))&&(h<top-1.5)&&(h>low+1.5),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/organ/d/cr-"
+   }
+  },
+  {
+   "name": "foot",
+   "styleValue": {
+    "expression": "end/organ/d/foot"
+   }
+  },
+  {
+   "name": "low",
+   "styleValue": {
+    "expression": "end/organ/d/low"
+   }
+  },
+  {
+   "name": "mouth",
+   "styleValue": {
+    "expression": "end/organ/d/mouth"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/organ/d/top"
+   }
+  }
+ ]
+}

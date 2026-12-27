@@ -1,0 +1,17 @@
+{
+ "expression": "((z)*0.76484-(x)*0.64422)-(cJ+.5+(((sin((cI)*12.9898+(cJ)*78.233+75.438)*43758.5453+100000)%1)-.5)*0.4)*72",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/rift/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/rift/q/cj-"
+   }
+  }
+ ]
+}

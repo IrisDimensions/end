@@ -1,0 +1,58 @@
+{
+ "expression": "sE*sqrt(1+(tx*tx+tz*tz)*.5)-.4-far*((sin((sI)*12.9898+(sJ)*78.233+226.314)*43758.5453+100000)%1)*9+far*2.2*(nnn((x)/13+54.93,(h)*0.07692+17.10,(z)/13+27.39)*2-1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/d/far"
+   }
+  },
+  {
+   "name": "sE",
+   "styleValue": {
+    "expression": "end/hours/d/se-"
+   }
+  },
+  {
+   "name": "sI",
+   "styleValue": {
+    "expression": "end/hours/d/si-"
+   }
+  },
+  {
+   "name": "sJ",
+   "styleValue": {
+    "expression": "end/hours/d/sj-"
+   }
+  },
+  {
+   "name": "tx",
+   "styleValue": {
+    "expression": "end/hours/d/tx"
+   }
+  },
+  {
+   "name": "tz",
+   "styleValue": {
+    "expression": "end/hours/d/tz"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

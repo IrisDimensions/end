@@ -1,0 +1,29 @@
+{
+ "expression": "cZ-9*cos(up/47+((sin((cI)*12.9898+(cJ)*78.233+226.314)*43758.5453+100000)%1)*6)-(up/60)^2*(((sin((cI)*12.9898+(cJ)*78.233+264.033)*43758.5453+100000)%1)-.5)*3",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/q/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/q/cj-"
+   }
+  },
+  {
+   "name": "cZ",
+   "styleValue": {
+    "expression": "end/helix/q/cz-"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/helix/q/up"
+   }
+  }
+ ]
+}

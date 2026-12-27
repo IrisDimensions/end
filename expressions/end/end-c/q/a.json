@@ -1,0 +1,17 @@
+{
+ "expression": "(t/6.28318530718+1)*12+.5+(mid-.5)*.10",
+ "variables": [
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-c/q/mid"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/end-c/q/t"
+   }
+  }
+ ]
+}

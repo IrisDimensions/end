@@ -1,0 +1,17 @@
+{
+ "expression": "min(min(min(62.6,47.4+max(0,94-x)*.68)+1.2*(mid-.5)-h,h-(33+max(0,94-x)*.68)-abs(z)*.8+9*(mid-.5)),min(6.5-abs(z)+4*(mid-.5),min(95.5-x,x-66)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-a/d/mid"
+   }
+  }
+ ]
+}

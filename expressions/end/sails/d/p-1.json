@@ -1,0 +1,17 @@
+{
+ "expression": "if((up>2.5)&&(band<.66),0,1)",
+ "variables": [
+  {
+   "name": "band",
+   "styleValue": {
+    "expression": "end/sails/d/band"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/d/up"
+   }
+  }
+ ]
+}

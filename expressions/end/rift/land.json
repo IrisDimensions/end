@@ -1,0 +1,12 @@
+{
+ "expression": "if(y<104,0,.5+min(1,max(-1,(d(x,y,z)+y-256)/128))/2)",
+ "functions": [
+  {
+   "name": "d",
+   "args": 3,
+   "styleValue": {
+    "expression": "end/rift/d/d-"
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "expression": "min(min(top-h,tear),(224+31*(big-.5))*(1-u^.80)-r-9*min(1,max(0,((u)-(0.8))/((1)-(0.8))))+min(1,max(0,((bowl-h)-(5))/((26)-(5))))*(1-u)*28*(((h/34+2*t/6.28318530718+100+.3*big)%1)-.5)+7*(fine-.5))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "big",
+   "styleValue": {
+    "expression": "end/end-b/q/big"
+   }
+  },
+  {
+   "name": "bowl",
+   "styleValue": {
+    "expression": "end/end-b/q/bowl"
+   }
+  },
+  {
+   "name": "fine",
+   "styleValue": {
+    "expression": "end/end-b/q/fine"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-b/q/r"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/end-b/q/t"
+   }
+  },
+  {
+   "name": "tear",
+   "styleValue": {
+    "expression": "end/end-b/q/tear"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/end-b/q/top"
+   }
+  },
+  {
+   "name": "u",
+   "styleValue": {
+    "expression": "end/end-b/q/u"
+   }
+  }
+ ]
+}

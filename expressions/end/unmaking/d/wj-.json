@@ -1,0 +1,11 @@
+{
+ "expression": "floor((z)/640-.5)+floor(wK/2)",
+ "variables": [
+  {
+   "name": "wK",
+   "styleValue": {
+    "expression": "end/unmaking/d/wk-"
+   }
+  }
+ ]
+}

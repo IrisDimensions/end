@@ -1,0 +1,76 @@
+{
+ "expression": "if((abs(fu)>=a)||(up>high*1.02),-20,min(min(thin-abs(fo-bend),high*prof+2*(mmm((x)/16+106.86,(z)/16+54.78)*2-1)-up),min(eye,m-3)))",
+ "variables": [
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/sails/d/a"
+   }
+  },
+  {
+   "name": "bend",
+   "styleValue": {
+    "expression": "end/sails/d/bend"
+   }
+  },
+  {
+   "name": "eye",
+   "styleValue": {
+    "expression": "end/sails/d/eye"
+   }
+  },
+  {
+   "name": "fo",
+   "styleValue": {
+    "expression": "end/sails/d/fo"
+   }
+  },
+  {
+   "name": "fu",
+   "styleValue": {
+    "expression": "end/sails/d/fu"
+   }
+  },
+  {
+   "name": "high",
+   "styleValue": {
+    "expression": "end/sails/d/high"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/sails/d/m"
+   }
+  },
+  {
+   "name": "prof",
+   "styleValue": {
+    "expression": "end/sails/d/prof"
+   }
+  },
+  {
+   "name": "thin",
+   "styleValue": {
+    "expression": "end/sails/d/thin"
+   }
+  },
+  {
+   "name": "up",
+   "styleValue": {
+    "expression": "end/sails/d/up"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

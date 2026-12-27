@@ -1,0 +1,23 @@
+{
+ "expression": "bowl+crest+3*(mid-.5)",
+ "variables": [
+  {
+   "name": "bowl",
+   "styleValue": {
+    "expression": "end/end-b/q/bowl"
+   }
+  },
+  {
+   "name": "crest",
+   "styleValue": {
+    "expression": "end/end-b/q/crest"
+   }
+  },
+  {
+   "name": "mid",
+   "styleValue": {
+    "expression": "end/end-b/q/mid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "expression": "if((s<-.3)||(s>=1)||(cF>170),-20,8.8*max(0,1-max(0,s))^.72*(1+.13*sin(h/3.2))-sqrt((cR-way)^2+((a%1-.5)*6.28318530718/n*cR)^2)+1.3*(nnn((x)/9+124.17,(h)*0.11111+39.90,(z)/9+63.91)*2-1))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/dimming/q/a"
+   }
+  },
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/dimming/q/cf-"
+   }
+  },
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/dimming/q/cr-"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/dimming/q/n"
+   }
+  },
+  {
+   "name": "s",
+   "styleValue": {
+    "expression": "end/dimming/q/s"
+   }
+  },
+  {
+   "name": "way",
+   "styleValue": {
+    "expression": "end/dimming/q/way"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

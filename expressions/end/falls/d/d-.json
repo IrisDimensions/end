@@ -1,0 +1,23 @@
+{
+ "expression": "max(-24,min(24,max(rock,if(pour<.1,-20,sheet))))",
+ "variables": [
+  {
+   "name": "pour",
+   "styleValue": {
+    "expression": "end/falls/d/pour"
+   }
+  },
+  {
+   "name": "rock",
+   "styleValue": {
+    "expression": "end/falls/d/rock"
+   }
+  },
+  {
+   "name": "sheet",
+   "styleValue": {
+    "expression": "end/falls/d/sheet"
+   }
+  }
+ ]
+}

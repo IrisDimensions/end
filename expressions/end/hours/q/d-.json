@@ -1,0 +1,52 @@
+{
+ "expression": "max(-24,min(24,if((far>1.12)||lost,-20,min(min(-p,side-max(0,-p-4)*.42),p+thick+3*(nnn((x)/14+89.55,(h)*0.07143+28.50,(z)/14+45.65)*2-1)))))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "far",
+   "styleValue": {
+    "expression": "end/hours/q/far"
+   }
+  },
+  {
+   "name": "lost",
+   "styleValue": {
+    "expression": "end/hours/q/lost"
+   }
+  },
+  {
+   "name": "p",
+   "styleValue": {
+    "expression": "end/hours/q/p"
+   }
+  },
+  {
+   "name": "side",
+   "styleValue": {
+    "expression": "end/hours/q/side"
+   }
+  },
+  {
+   "name": "thick",
+   "styleValue": {
+    "expression": "end/hours/q/thick"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "The Last Hour",
+ "landBiomes": [
+  "end/end-c"
+ ],
+ "seaBiomes": [
+  "end/end-c"
+ ],
+ "shoreBiomes": [
+  "end/end-c"
+ ]
+}

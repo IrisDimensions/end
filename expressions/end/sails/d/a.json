@@ -1,0 +1,17 @@
+{
+ "expression": "38+26*((sin((gi)*12.9898+(gj)*78.233+113.157)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "gi",
+   "styleValue": {
+    "expression": "end/sails/d/gi"
+   }
+  },
+  {
+   "name": "gj",
+   "styleValue": {
+    "expression": "end/sails/d/gj"
+   }
+  }
+ ]
+}

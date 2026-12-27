@@ -1,0 +1,17 @@
+{
+ "expression": "128+44*((sin((cI)*12.9898+(cJ)*78.233+301.752)*43758.5453+100000)%1)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/d/cj-"
+   }
+  }
+ ]
+}

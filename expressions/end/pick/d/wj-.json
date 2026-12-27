@@ -1,0 +1,11 @@
+{
+ "expression": "floor((y)/640-.5)+floor(wK/2)",
+ "variables": [
+  {
+   "name": "wK",
+   "styleValue": {
+    "expression": "end/pick/d/wk-"
+   }
+  }
+ ]
+}

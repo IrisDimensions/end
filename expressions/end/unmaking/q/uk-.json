@@ -1,0 +1,29 @@
+{
+ "expression": "if(ud0=min(min(ud0,ud1),min(ud2,ud3)),0,if(ud1=min(min(ud0,ud1),min(ud2,ud3)),1,if(ud2=min(min(ud0,ud1),min(ud2,ud3)),2,3)))",
+ "variables": [
+  {
+   "name": "ud0",
+   "styleValue": {
+    "expression": "end/unmaking/q/ud0"
+   }
+  },
+  {
+   "name": "ud1",
+   "styleValue": {
+    "expression": "end/unmaking/q/ud1"
+   }
+  },
+  {
+   "name": "ud2",
+   "styleValue": {
+    "expression": "end/unmaking/q/ud2"
+   }
+  },
+  {
+   "name": "ud3",
+   "styleValue": {
+    "expression": "end/unmaking/q/ud3"
+   }
+  }
+ ]
+}

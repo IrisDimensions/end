@@ -1,0 +1,88 @@
+{
+ "name": "Shattered Hours",
+ "landBiomes": [
+  "end/hours"
+ ],
+ "seaBiomes": [
+  "end/hours"
+ ],
+ "shoreBiomes": [
+  "end/hours"
+ ],
+ "structures": [
+  {
+   "structures": [
+    "end/city/echoes-1",
+    "end/city/echoes-2",
+    "end/city/slices-1",
+    "end/city/slices-2",
+    "end/city/ribbon-1",
+    "end/city/ribbon-2"
+   ],
+   "placementId": "end-cities",
+   "distribution": "RANDOM_SPREAD",
+   "spacing": 48,
+   "separation": 20,
+   "salt": 9101,
+   "minHeight": 20
+  },
+  {
+   "structures": [
+    "end/site/field-1",
+    "end/site/field-2",
+    "end/site/loaf-1",
+    "end/site/loaf-2"
+   ],
+   "placementId": "end-sites",
+   "distribution": "RANDOM_SPREAD",
+   "spacing": 40,
+   "separation": 16,
+   "salt": 9102,
+   "minHeight": 20
+  },
+  {
+   "structures": [
+    "end/wonder/chain-1",
+    "end/wonder/chain-2",
+    "end/wonder/door-1",
+    "end/wonder/door-2",
+    "end/wonder/slab-1",
+    "end/wonder/slab-2",
+    "end/wonder/stack-1",
+    "end/wonder/stack-2",
+    "end/wonder/twins-1",
+    "end/wonder/twins-2"
+   ],
+   "placementId": "end-wonders",
+   "distribution": "RANDOM_SPREAD",
+   "spacing": 34,
+   "separation": 14,
+   "salt": 9103,
+   "minHeight": 20
+  },
+  {
+   "structures": [
+    "end/wonder/sky-chain-1",
+    "end/wonder/sky-chain-2",
+    "end/wonder/sky-ring-1",
+    "end/wonder/sky-ring-2",
+    "end/wonder/sky-slab-1",
+    "end/wonder/sky-slab-2",
+    "end/wonder/sky-stack-1",
+    "end/wonder/sky-stack-2",
+    "end/wonder/sky-stair-1",
+    "end/wonder/sky-stair-2",
+    "end/wonder/sky-twins-1",
+    "end/wonder/sky-twins-2"
+   ],
+   "placementId": "end-sky",
+   "distribution": "RANDOM_SPREAD",
+   "spacing": 46,
+   "separation": 18,
+   "salt": 9104,
+   "anchor": "HEIGHT_BAND",
+   "minHeight": 196,
+   "maxHeight": 236
+  }
+ ]
+}

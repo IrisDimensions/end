@@ -1,0 +1,14 @@
+{
+ "expression": "58*max(0,(mmm((x)/33+366.51,(z)/33+191.73)*2-1)-.04)+22*max(0,(mmm((x)/15+383.82,(z)/15+200.86)*2-1)-.05)",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

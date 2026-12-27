@@ -1,0 +1,23 @@
+{
+ "expression": "max(0,lift-h)/max(8,deep)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "deep",
+   "styleValue": {
+    "expression": "end/end-c/d/deep"
+   }
+  },
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/end-c/d/lift"
+   }
+  }
+ ]
+}

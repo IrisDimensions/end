@@ -1,0 +1,23 @@
+{
+ "expression": "min(if((lx-30)*.62-(lz+20)*.785>0,abs((lx-30)*.785+(lz+20)*.62)+max(0,dial-74)*3,99),if((lx-30)*.94+(lz+20)*.34<0,abs((lz+20)*.94-(lx-30)*.34)+max(0,dial-50)*3-1.5,99))",
+ "variables": [
+  {
+   "name": "dial",
+   "styleValue": {
+    "expression": "end/hours/d/dial"
+   }
+  },
+  {
+   "name": "lx",
+   "styleValue": {
+    "expression": "end/hours/d/lx"
+   }
+  },
+  {
+   "name": "lz",
+   "styleValue": {
+    "expression": "end/hours/d/lz"
+   }
+  }
+ ]
+}

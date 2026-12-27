@@ -1,0 +1,53 @@
+{
+ "expression": "if(n<.5,-20,min(slab-h,rim-q^1.7*28+min(1,max(0,((lift-h)-(3))/((14)-(3))))*5*cos(a*18+h*.10)+6*(fine-.5)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/end-c/d/a"
+   }
+  },
+  {
+   "name": "fine",
+   "styleValue": {
+    "expression": "end/end-c/d/fine"
+   }
+  },
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/end-c/d/lift"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/end-c/d/n"
+   }
+  },
+  {
+   "name": "q",
+   "styleValue": {
+    "expression": "end/end-c/d/q"
+   }
+  },
+  {
+   "name": "rim",
+   "styleValue": {
+    "expression": "end/end-c/d/rim"
+   }
+  },
+  {
+   "name": "slab",
+   "styleValue": {
+    "expression": "end/end-c/d/slab"
+   }
+  }
+ ]
+}

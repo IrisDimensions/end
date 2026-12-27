@@ -1,0 +1,29 @@
+{
+ "expression": "if((h>flat-2)&&(r<130)&&((abs(r-117)<1.5)||(abs(r-72)<1.1)||((tick<1.5)&&(r>101)&&(r<115))||((x*-0.25882+z*-0.96592>-14)&&(x*-0.25882+z*-0.96592<54)&&(abs(z*-0.25882-x*-0.96592)<3.2*(1-max(0,x*-0.25882+z*-0.96592)/67.5)))||((x*-0.50000+z*-0.86602>-14)&&(x*-0.50000+z*-0.86602<88)&&(abs(z*-0.50000-x*-0.86602)<2.7*(1-max(0,x*-0.50000+z*-0.86602)/110.0)))),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "flat",
+   "styleValue": {
+    "expression": "end/end-c/d/flat"
+   }
+  },
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  },
+  {
+   "name": "tick",
+   "styleValue": {
+    "expression": "end/end-c/d/tick"
+   }
+  }
+ ]
+}

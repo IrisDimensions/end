@@ -1,0 +1,14 @@
+{
+ "expression": "62+12*(mmm((x)/150+54.93,(z)/150+27.39)*2-1)+4*(mmm((x)/44+72.24,(z)/44+36.52)*2-1)",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

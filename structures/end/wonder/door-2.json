@@ -1,0 +1,22 @@
+{
+  "maxSizeChunks": 6,
+  "family": "end/door",
+  "loot": [
+    "end/keepsake"
+  ],
+  "layout": {
+    "apart": 240,
+    "site": {
+      "ground": "KEEP",
+      "maxSlope": 0.5,
+      "center": [
+        {
+          "place": [
+            "end/wonder/door-2"
+          ],
+          "sink": 14
+        }
+      ]
+    }
+  }
+}

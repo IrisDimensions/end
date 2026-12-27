@@ -1,0 +1,34 @@
+{
+ "expression": "max(0,(mmm((cA)/150+37.62,(cB)/150+18.26)*2-1)*.5+.5+(hr-.5)*.10)",
+ "variables": [
+  {
+   "name": "cA",
+   "styleValue": {
+    "expression": "end/organ/q/ca-"
+   }
+  },
+  {
+   "name": "cB",
+   "styleValue": {
+    "expression": "end/organ/q/cb-"
+   }
+  },
+  {
+   "name": "hr",
+   "styleValue": {
+    "expression": "end/organ/q/hr"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

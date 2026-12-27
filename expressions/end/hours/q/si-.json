@@ -1,0 +1,11 @@
+{
+ "expression": "floor((x)/62-.5)+sK%2",
+ "variables": [
+  {
+   "name": "sK",
+   "styleValue": {
+    "expression": "end/hours/q/sk-"
+   }
+  }
+ ]
+}

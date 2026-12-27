@@ -1,0 +1,17 @@
+{
+ "expression": "floor(a)%n",
+ "variables": [
+  {
+   "name": "a",
+   "styleValue": {
+    "expression": "end/dimming/d/a"
+   }
+  },
+  {
+   "name": "n",
+   "styleValue": {
+    "expression": "end/dimming/d/n"
+   }
+  }
+ ]
+}

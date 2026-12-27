@@ -1,0 +1,23 @@
+{
+ "expression": "abs(((atan2(lz+20,lx-30)/6.28318530718+1)*12+.5)%1-.5)*6.28318530718/12*dial",
+ "variables": [
+  {
+   "name": "dial",
+   "styleValue": {
+    "expression": "end/hours/d/dial"
+   }
+  },
+  {
+   "name": "lx",
+   "styleValue": {
+    "expression": "end/hours/d/lx"
+   }
+  },
+  {
+   "name": "lz",
+   "styleValue": {
+    "expression": "end/hours/d/lz"
+   }
+  }
+ ]
+}

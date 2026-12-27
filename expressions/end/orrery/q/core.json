@@ -1,0 +1,46 @@
+{
+ "expression": "if(abs(y0)>76,-20,min(5+27*(abs(y0)/58)^1.5*(abs(y0)<=58)+(abs(y0)>58)*(32-(abs(y0)-58)*1.6),40)-cr+2.4*(nnn((x)/13+37.62,(h)*0.07692+11.40,(z)/13+18.26)*2-1)+1.5*sin(4*atan2(cz,cx)+y0*.09))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/orrery/q/cr"
+   }
+  },
+  {
+   "name": "cx",
+   "styleValue": {
+    "expression": "end/orrery/q/cx"
+   }
+  },
+  {
+   "name": "cz",
+   "styleValue": {
+    "expression": "end/orrery/q/cz"
+   }
+  },
+  {
+   "name": "y0",
+   "styleValue": {
+    "expression": "end/orrery/q/y0"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

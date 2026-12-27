@@ -1,0 +1,11 @@
+{
+ "expression": "if(gem>-1.5,0,1)",
+ "variables": [
+  {
+   "name": "gem",
+   "styleValue": {
+    "expression": "end/rift/d/gem"
+   }
+  }
+ ]
+}

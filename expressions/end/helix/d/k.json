@@ -1,0 +1,17 @@
+{
+ "expression": "if(((sin((cI)*12.9898+(cJ)*78.233+339.471)*43758.5453+100000)%1)<.40,2,3)",
+ "variables": [
+  {
+   "name": "cI",
+   "styleValue": {
+    "expression": "end/helix/d/ci-"
+   }
+  },
+  {
+   "name": "cJ",
+   "styleValue": {
+    "expression": "end/helix/d/cj-"
+   }
+  }
+ ]
+}

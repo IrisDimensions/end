@@ -1,0 +1,40 @@
+{
+ "expression": "58+7*(mmm((x)/170+106.86,(z)/170+54.78)*2-1)+3.4*(if(dune<.74,dune/.74,(1-dune)/.26)-.5)*min(1,max(0,(((mmm((x)/140+124.17,(z)/140+63.91)*2-1))-(-0.25))/((0.25)-(-0.25))))*min(1,max(0,((cR)-(cr*1.2))/((cr*2)-(cr*1.2))))+rim",
+ "variables": [
+  {
+   "name": "cR",
+   "styleValue": {
+    "expression": "end/shore/q/cr-"
+   }
+  },
+  {
+   "name": "cr",
+   "styleValue": {
+    "expression": "end/shore/q/cr"
+   }
+  },
+  {
+   "name": "dune",
+   "styleValue": {
+    "expression": "end/shore/q/dune"
+   }
+  },
+  {
+   "name": "rim",
+   "styleValue": {
+    "expression": "end/shore/q/rim"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

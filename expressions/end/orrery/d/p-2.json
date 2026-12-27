@@ -1,0 +1,53 @@
+{
+ "expression": "if(((g0>-2)&&(q0>1))||((g1>-2)&&(q1>1))||((g2>-2)&&(q2>1))||((g3>-2)&&(q3>1)),0,1)",
+ "variables": [
+  {
+   "name": "g0",
+   "styleValue": {
+    "expression": "end/orrery/d/g0"
+   }
+  },
+  {
+   "name": "g1",
+   "styleValue": {
+    "expression": "end/orrery/d/g1"
+   }
+  },
+  {
+   "name": "g2",
+   "styleValue": {
+    "expression": "end/orrery/d/g2"
+   }
+  },
+  {
+   "name": "g3",
+   "styleValue": {
+    "expression": "end/orrery/d/g3"
+   }
+  },
+  {
+   "name": "q0",
+   "styleValue": {
+    "expression": "end/orrery/d/q0"
+   }
+  },
+  {
+   "name": "q1",
+   "styleValue": {
+    "expression": "end/orrery/d/q1"
+   }
+  },
+  {
+   "name": "q2",
+   "styleValue": {
+    "expression": "end/orrery/d/q2"
+   }
+  },
+  {
+   "name": "q3",
+   "styleValue": {
+    "expression": "end/orrery/d/q3"
+   }
+  }
+ ]
+}

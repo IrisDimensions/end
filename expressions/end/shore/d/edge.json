@@ -1,0 +1,14 @@
+{
+ "expression": "(min(sqrt((x)^2+(z)^2)-1005,1170-sqrt((x)^2+(z)^2))+30*(mmm((x)/84+1560.90,(z)/84+821.70)*2-1)+9*(mmm((x)/27+1578.21,(z)/27+830.83)*2-1))",
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

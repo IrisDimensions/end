@@ -1,0 +1,29 @@
+{
+ "expression": "if(wet&&(f>.12)&&(f<.62)&&(h>top-1.6),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "f",
+   "styleValue": {
+    "expression": "end/falls/d/f"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/falls/d/top"
+   }
+  },
+  {
+   "name": "wet",
+   "styleValue": {
+    "expression": "end/falls/d/wet"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "family": "end/site/frames",
+  "maxSizeChunks": 6,
+  "loot": [
+    "end/stores"
+  ],
+  "layout": {
+    "apart": 120,
+    "site": {
+      "ground": "KEEP",
+      "maxSlope": 0.35,
+      "center": [
+        {
+          "place": [
+            "end/site/frames-1"
+          ],
+          "sink": 3
+        }
+      ]
+    }
+  }
+}

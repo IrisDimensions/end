@@ -1,0 +1,17 @@
+{
+ "expression": "abs(((t/6.28318530718+1)*12+.5)%1-.5)*6.28318530718/12*r",
+ "variables": [
+  {
+   "name": "r",
+   "styleValue": {
+    "expression": "end/end-c/d/r"
+   }
+  },
+  {
+   "name": "t",
+   "styleValue": {
+    "expression": "end/end-c/d/t"
+   }
+  }
+ ]
+}

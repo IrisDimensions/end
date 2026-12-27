@@ -1,0 +1,58 @@
+{
+ "expression": "max(-24,min(24,(max(claw,min(min(top-h,min(m,if(cF>170,99,cR2-pit))),h-(top)+6+max(0,m)^.8*1.7*(1+.5*(nnn((x)/38+141.48,(h)*0.01053+45.60,(z)/38+73.04)*2-1))+8*(nnn((x)/15+158.79,(h)*0.02333+51.30,(z)/15+82.17)*2-1)))+max(5-abs((claw)-(min(min(top-h,min(m,if(cF>170,99,cR2-pit))),h-(top)+6+max(0,m)^.8*1.7*(1+.5*(nnn((x)/38+141.48,(h)*0.01053+45.60,(z)/38+73.04)*2-1))+8*(nnn((x)/15+158.79,(h)*0.02333+51.30,(z)/15+82.17)*2-1)))),0)^2/20)))",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/hq"
+   }
+  },
+  {
+   "name": "cF",
+   "styleValue": {
+    "expression": "end/dimming/q/cf-"
+   }
+  },
+  {
+   "name": "cR2",
+   "styleValue": {
+    "expression": "end/dimming/q/cr-2"
+   }
+  },
+  {
+   "name": "claw",
+   "styleValue": {
+    "expression": "end/dimming/q/claw"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/dimming/q/m"
+   }
+  },
+  {
+   "name": "pit",
+   "styleValue": {
+    "expression": "end/dimming/q/pit"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/dimming/q/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "nnn",
+   "args": 3,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 11,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "expression": "if((m>1)&&(h<top+1)&&(h>top-7)&&(lift%1>.60)&&(lift%1<.94)&&((mmm((x)/60+158.79,(z)/60+82.17)*2-1)>-.12),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "lift",
+   "styleValue": {
+    "expression": "end/groves/d/lift"
+   }
+  },
+  {
+   "name": "m",
+   "styleValue": {
+    "expression": "end/groves/d/m"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/groves/d/top"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

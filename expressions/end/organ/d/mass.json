@@ -1,0 +1,40 @@
+{
+ "expression": "min((mmm((cA)/220+20.31,(cB)/220+9.13)*2-1)*.85+.36+hr*.05,((min(uE-26,sqrt((cA)^2+(cB)^2)-1220))+8)/110)",
+ "variables": [
+  {
+   "name": "cA",
+   "styleValue": {
+    "expression": "end/organ/d/ca-"
+   }
+  },
+  {
+   "name": "cB",
+   "styleValue": {
+    "expression": "end/organ/d/cb-"
+   }
+  },
+  {
+   "name": "hr",
+   "styleValue": {
+    "expression": "end/organ/d/hr"
+   }
+  },
+  {
+   "name": "uE",
+   "styleValue": {
+    "expression": "end/organ/d/ue-"
+   }
+  }
+ ],
+ "functions": [
+  {
+   "name": "mmm",
+   "args": 2,
+   "styleValue": {
+    "style": "SIMPLEX",
+    "seed": 12,
+    "zoom": 0.015625
+   }
+  }
+ ]
+}

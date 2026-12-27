@@ -1,0 +1,255 @@
+{
+ "name": "Shattered Hours",
+ "derivative": "minecraft:end_highlands",
+ "vanillaDerivative": "minecraft:end_highlands",
+ "color": "#f2d9a0",
+ "layers": [
+  {
+   "palette": [
+    {
+     "block": "minecraft:end_stone"
+    }
+   ],
+   "minHeight": 1,
+   "maxHeight": 1,
+   "style": {
+    "style": "STATIC"
+   },
+   "zoom": 5
+  }
+ ],
+ "generators": [
+  {
+   "generator": "flat",
+   "min": 256,
+   "max": 256
+  }
+ ],
+ "ores": [
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:air"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 1,
+   "range": {
+    "min": 0,
+    "max": 4
+   },
+   "chanceStyle": {
+    "style": "FLAT"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:obsidian",
+      "weight": 5
+     },
+     {
+      "block": "minecraft:crying_obsidian"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 68,
+    "max": 378
+   },
+   "chanceStyle": {
+    "expression": "end/hours/d/p-0"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:purpur_block"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 68,
+    "max": 378
+   },
+   "chanceStyle": {
+    "expression": "end/hours/d/p-1"
+   }
+  },
+  {
+   "generateSurface": true,
+   "palette": {
+    "palette": [
+     {
+      "block": "minecraft:end_stone_bricks",
+      "weight": 9
+     },
+     {
+      "block": "minecraft:end_stone"
+     }
+    ],
+    "style": {
+     "style": "STATIC"
+    },
+    "zoom": 5
+   },
+   "threshold": 0.5,
+   "range": {
+    "min": 68,
+    "max": 378
+   },
+   "chanceStyle": {
+    "expression": "end/hours/d/p-2"
+   }
+  }
+ ],
+ "terrain3D": {
+  "seed": 5,
+  "amplitude": 128,
+  "horizontalScale": 64,
+  "verticalScale": 64,
+  "crackDepth": 128,
+  "crackWidth": 32,
+  "crackScale": 64,
+  "minimumSlope": 0,
+  "slopeFade": 1,
+  "fluidClearance": 0,
+  "fluidFade": 1,
+  "densityStyle": {
+   "expression": "end/hours/land"
+  },
+  "crackStyle": {
+   "expression": "end/hours/rift"
+  }
+ },
+ "decorators": [
+  {
+   "chance": 0.0016,
+   "palette": [
+    {
+     "block": "minecraft:end_rod",
+     "data": {
+      "facing": "up"
+     }
+    }
+   ],
+   "style": {
+    "style": "STATIC",
+    "zoom": 1.0
+   },
+   "stackMin": 1,
+   "stackMax": 1,
+   "whitelist": [
+    {
+     "block": "minecraft:end_stone"
+    },
+    {
+     "block": "minecraft:end_stone_bricks"
+    },
+    {
+     "block": "minecraft:purpur_block"
+    }
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "place": [
+    "end/post/1",
+    "end/post/2",
+    "end/post/3",
+    "end/post/4",
+    "end/post/5"
+   ],
+   "chance": 0.55,
+   "density": 1,
+   "mode": "CENTER_HEIGHT",
+   "translate": {
+    "x": 0,
+    "y": -4,
+    "z": 0
+   },
+   "clamp": {
+    "minimumHeight": 12,
+    "maximumHeight": 575
+   },
+   "surfaceSupportBuffer": 0,
+   "groundWhitelist": [
+    "minecraft:end_stone_bricks"
+   ],
+   "slopeCondition": {
+    "minimumSlope": 0,
+    "maximumSlope": 0.8
+   }
+  },
+  {
+   "place": [
+    "end/rubble/1",
+    "end/rubble/2",
+    "end/rubble/3",
+    "end/rubble/4",
+    "end/rubble/5",
+    "end/rubble/6",
+    "end/rubble/7",
+    "end/rubble/8"
+   ],
+   "chance": 0.1,
+   "density": 1,
+   "mode": "FLOATING",
+   "translate": {
+    "x": 0,
+    "y": 148,
+    "z": 0,
+    "yRandom": 150
+   }
+  }
+ ],
+ "customDerivitives": [
+  {
+   "id": "end_hours",
+   "temperature": 0.5,
+   "humidity": 0.0,
+   "downfallType": "none",
+   "skyColor": "#2a2560",
+   "fogColor": "#2a2560",
+   "waterColor": "#62529e",
+   "waterFogColor": "#22149e",
+   "grassColor": "#8f7fb0",
+   "foliageColor": "#8f7fb0",
+   "ambientParticle": {
+    "particle": "minecraft:reverse_portal",
+    "rarity": 60
+   },
+   "spawnRarity": 1,
+   "spawns": [
+    {
+     "type": "minecraft:enderman",
+     "minCount": 1,
+     "maxCount": 4,
+     "weight": 10,
+     "group": "MONSTER"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "expression": "if((claw>-2)&&(h>top-2),0,1)",
+ "variables": [
+  {
+   "name": "h",
+   "styleValue": {
+    "expression": "v/h"
+   }
+  },
+  {
+   "name": "claw",
+   "styleValue": {
+    "expression": "end/dimming/d/claw"
+   }
+  },
+  {
+   "name": "top",
+   "styleValue": {
+    "expression": "end/dimming/d/top"
+   }
+  }
+ ]
+}
