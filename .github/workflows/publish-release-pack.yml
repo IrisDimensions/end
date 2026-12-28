@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PACK_TITLE: The End of Time
+  PACK_TITLE: The End
   ASSET_PATH: end.zip
   DIMENSION_PATH: dimensions/end.json
 

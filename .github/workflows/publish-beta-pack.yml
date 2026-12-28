@@ -15,7 +15,7 @@ concurrency:
 
 env:
   RELEASE_TAG: beta
-  RELEASE_TITLE: The End of Time Beta
+  RELEASE_TITLE: The End Beta
   ASSET_PATH: end.zip
 
 jobs:

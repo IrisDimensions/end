@@ -1,8 +1,8 @@
-![The End of Time: the clock face of The Last Hour with six obsidian pillars in its middle, and two broken towers in the purple sky behind it](.github/pictures/header.webp)
+![The End: the clock face of The Last Hour with six obsidian pillars in its middle, and two broken towers in the purple sky behind it](.github/pictures/header.webp)
 
-# The End of Time
+# The End
 
-The End of Time is an [Iris](https://github.com/VolmitSoftware/Iris) pack that generates a new End: a new main island for the dragon fight, and ten biomes and a shore on the islands beyond it. Made by [Brian](https://github.com/NextdoorPsycho).
+An [Iris](https://github.com/VolmitSoftware/Iris) pack that generates a new End: a new main island for the dragon fight, and ten biomes and a shore on the islands beyond it. Made by [Brian](https://github.com/NextdoorPsycho).
 
 It needs Iris 5.0.0 or newer.
 
