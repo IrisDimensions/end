@@ -1,5 +1,7 @@
 # The End of Time
 
+![The Last Hour: a cracked clock face floating in a purple sky, six obsidian pillars in its middle and three broken towers beside it](.github/pictures/the-last-hour.webp)
+
 The End of Time is an [Iris](https://github.com/VolmitSoftware/Iris) pack that generates a new End: a new main island for the dragon fight, and ten biomes and a shore on the islands beyond it. Made by [Brian](https://github.com/NextdoorPsycho).
 
 It needs Iris 5.0.0 or newer.
@@ -12,7 +14,15 @@ There are three main islands. The world's seed decides which one a world gets.
 - Maelstrom: rings of obsidian and purpur run around the middle.
 - The Last Hour: a cracked clock face.
 
-Six obsidian fangs lean in over the exit portal, and each holds an end crystal that heals the dragon. Beside the island float three obsidian towers: a hand, a ribcage and a broken tower. The first time the dragon dies, an end gateway opens in each tower. The seed also picks one of three arrangements for the fangs and towers.
+![The three main islands from left to right: Galaxy, Maelstrom and The Last Hour](.github/pictures/main-islands.webp)
+
+Six obsidian pillars stand in a ring and lean in over the exit portal. Each one splits into three strands around an end crystal that heals the dragon, and the strands close again above it.
+
+![The pillars seen from the exit portal, with an end crystal burning inside each one](.github/pictures/pillars.webp)
+
+Beside the island float three obsidian towers: a hand, a ribcage and a broken tower. The first time the dragon dies, an end gateway opens in each tower. The seed also picks which tower stands where.
+
+![The place of a gateway: a floor with steps between the fingers of an obsidian hand](.github/pictures/gateway.webp)
 
 The dragon fight and the exit portal work as they do in Minecraft.
 
@@ -32,19 +42,27 @@ The dragon fight and the exit portal work as they do in Minecraft.
 | The Organ | A field of stone pipes of different heights |
 | The Unmaking | An island coming apart into floating cubes |
 
+![The eleven biomes in the order of the table, with a second view of The Unmaking at the end](.github/pictures/biomes.webp)
+
 ## End cities
 
 The pack has its own End cities, and Minecraft's do not generate. Each one is a building that has come apart: a cube burst open around a glowing core, a tower cut into floating storeys, a black block with a lit crack, a folded band of rooms, or a tower beside its fading copies. They hold shulkers, shulker boxes, ender chests, End city loot and one elytra. Some folded bands end in an End ship.
 
 Smaller places with a chest and a shulker box lie between them.
 
+![Five End cities: a cube burst open around a glowing core, a tower cut into floating storeys, a black block with a lit crack, a folded band of rooms with a ship, a black tower beside its fading copies, and the End ship up close](.github/pictures/cities.webp)
+
 ## Dungeons
 
 A dungeon is a square hole cut right through an island. The land that was in it hangs inside in pieces, with rooms in them. Stairs lead down to a treasure room at the bottom, where a tall column of light stands among the chests.
 
+![Three dungeons from above, then the view up from the bottom, the treasure room and the view down from the edge](.github/pictures/dungeons.webp)
+
 ## Landmarks
 
 Fifteen kinds of landmark stand on the islands or float between them, most of them 120 to 200 blocks high: a black slab with a missing cube, two mountains tip to tip, a doorway for a giant, an island on a chain. Each hides at least one chest.
+
+![Nine landmarks: a black slab with a missing cube, land rising toward a black cube, a giant doorway, a chained island, two mountains tip to tip, a stair into the air, a broken ring, a tower with fading copies, and a tower of turned slices](.github/pictures/landmarks.webp)
 
 ## Install
 
