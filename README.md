@@ -40,7 +40,7 @@ Smaller places with a chest and a shulker box lie between them.
 
 ## Dungeons
 
-A dungeon is a square hole cut right through an island. The land that was in it hangs inside in pieces, with rooms in them. Stairs lead down to a treasure room at the bottom, and the beam of its beacon shows from far away.
+A dungeon is a square hole cut right through an island. The land that was in it hangs inside in pieces, with rooms in them. Stairs lead down to a treasure room at the bottom, where a tall column of light stands among the chests.
 
 ## Landmarks
 
@@ -88,3 +88,7 @@ More about both ways is in the Iris docs under [worlds](https://github.com/Volmi
 Every push to `main` replaces the `beta` prerelease. If the message of the newest commit contains `V+`, that commit becomes a stable release instead. The release takes its number from `version` in `dimensions/end.json`, so raise that number first: a number that is already released cannot be used again.
 
 The `Publish V+ Pack Release` workflow can also be started by hand. It is a dry run unless you turn `dry_run` off.
+
+## License
+
+The pack is in the public domain under the [Unlicense](LICENSE.md).
